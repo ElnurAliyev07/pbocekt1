@@ -1,0 +1,25 @@
+
+[
+{
+  "model": "workspace_page.herosection",
+  "pk": 1,
+  "fields": {
+    "created": "2025-01-23T12:57:29.480Z",
+    "updated": "2025-01-28T10:56:08.205Z",
+    "title": "Virtual ofis yarat",
+    "description": "Dizayn yaratmaq indi daha asandır. Alətlərimiz və şablonlarımızla istədiyiniz layihələri həyata keçirin.",
+    "image": "home/hero/ST1.png"
+  }
+},
+{
+  "model": "workspace_page.contactsection",
+  "pk": 1,
+  "fields": {
+    "created": "2025-01-23T13:04:24.112Z",
+    "updated": "2025-01-28T11:27:35.158Z",
+    "title": "Virtual ofis yarat",
+    "description": "İş və əməkdaş idarəedilməsi platforması.",
+    "image_overlay": "home-contact/contact_S2vHUxn.webp"
+  }
+}
+]

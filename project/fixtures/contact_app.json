@@ -1,0 +1,45 @@
+
+[
+{
+  "model": "contact.info",
+  "pk": 1,
+  "fields": {
+    "created": "2025-01-23T13:34:09.355Z",
+    "updated": "2025-01-27T09:28:55.746Z",
+    "title": "Əlaqə Vasitələrimiz",
+    "description": "Sualınız yaranıb? O zaman bizimlə əlaqə saxlayın.",
+    "location": "Bakı şəhəri, Yasamal rayonu, Abbas Mirzə Şərifzadə 1",
+    "location_iframe_link": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3039.7695529541684!2d49.80412517490486!3d40.36963385850619!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40307d83a2329327%3A0xa49521990a28c9cd!2sVR%20Media%20Marketinq%20agentliyi!5e0!3m2!1sen!2saz!4v1737969609562!5m2!1sen!2saz\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade"
+  }
+},
+{
+  "model": "contact.email",
+  "pk": 1,
+  "fields": {
+    "created": "2025-01-23T13:35:18.962Z",
+    "updated": "2025-01-27T09:28:14.308Z",
+    "info": 1,
+    "email": "info@taskfries.com"
+  }
+},
+{
+  "model": "contact.email",
+  "pk": 2,
+  "fields": {
+    "created": "2025-01-23T13:35:18.963Z",
+    "updated": "2025-01-27T09:28:14.309Z",
+    "info": 1,
+    "email": "info@mediamarketinq.az"
+  }
+},
+{
+  "model": "contact.phone",
+  "pk": 1,
+  "fields": {
+    "created": "2025-01-23T13:35:18.963Z",
+    "updated": "2025-01-27T09:28:14.309Z",
+    "info": 1,
+    "phone": "+994 50 242 06 89"
+  }
+}
+]

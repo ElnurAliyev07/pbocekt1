@@ -1,0 +1,186 @@
+
+[
+{
+  "model": "home.partner",
+  "pk": 1,
+  "fields": {
+    "name": "eqwd",
+    "logo": "logos/Frame_1597883681_1.png",
+    "url": null
+  }
+},
+{
+  "model": "home.partner",
+  "pk": 2,
+  "fields": {
+    "name": "asdsad",
+    "logo": "logos/Mstore_2.png",
+    "url": null
+  }
+},
+{
+  "model": "home.herosection",
+  "pk": 1,
+  "fields": {
+    "created": "2024-12-26T09:40:43.473Z",
+    "updated": "2025-01-28T11:06:00.208Z",
+    "title": "İş və əməkdaş idarəedilməsi platforması",
+    "description": "MediaMarketinq.az platforması ilə işinizi asanlaşdırın, layihələrinizi idarə edin, müştərilərlə əlaqə qurun və vaxtınıza qənaət edin!",
+    "image": "home/hero/ee483442ee718d6f2eca7188c8493fb2.png"
+  }
+},
+{
+  "model": "home.howtowork",
+  "pk": 1,
+  "fields": {
+    "created": "2024-12-27T14:04:45.379Z",
+    "updated": "2025-01-28T09:14:40.412Z",
+    "title": "Gəlir əldə edin",
+    "description": "Tapşırıqları yerinə yetirdikcə, ödənişlər hesabınıza köçürülür.",
+    "file": "home/how_to_work/gəlir_1.png"
+  }
+},
+{
+  "model": "home.howtowork",
+  "pk": 2,
+  "fields": {
+    "created": "2024-12-27T14:05:11.882Z",
+    "updated": "2025-01-28T09:14:27.407Z",
+    "title": "Layihələrə qoşulun",
+    "description": "Müştərilər layihələrini yerləşdirir və uyğun olan tapşırıqları seçə bilirsiz.",
+    "file": "home/how_to_work/LAHIYE.png"
+  }
+},
+{
+  "model": "home.howtowork",
+  "pk": 3,
+  "fields": {
+    "created": "2024-12-27T14:05:26.628Z",
+    "updated": "2025-01-28T09:13:59.552Z",
+    "title": "Profilinizi tamamlayın",
+    "description": "Bacarıqlarınızı, təcrübənizi və portfelinizi əlavə edin ki, müştərilər sizi daha tez tapsın.",
+    "file": "home/how_to_work/PROFILE_1.png"
+  }
+},
+{
+  "model": "home.howtowork",
+  "pk": 4,
+  "fields": {
+    "created": "2024-12-27T14:05:38.361Z",
+    "updated": "2025-01-28T09:12:43.485Z",
+    "title": "Qeydiyyatdan keçin",
+    "description": "Sadəcə bir neçə saniyə ərzində hesab yaradın və frilanser olaraq platformaya qoşulun.",
+    "file": "home/how_to_work/QEYDIYYAT_1.png"
+  }
+},
+{
+  "model": "home.statistics",
+  "pk": 1,
+  "fields": {
+    "created": "2024-12-27T14:07:36.765Z",
+    "updated": "2025-01-28T09:32:26.698Z",
+    "title": "Frilanser",
+    "number": 180,
+    "file": "home/statistics/FREELANCER.png"
+  }
+},
+{
+  "model": "home.statistics",
+  "pk": 2,
+  "fields": {
+    "created": "2024-12-27T14:07:48.100Z",
+    "updated": "2025-01-28T09:32:17.050Z",
+    "title": "Müsbət geridönüş",
+    "number": 12,
+    "file": "home/statistics/FEEDBACK.png"
+  }
+},
+{
+  "model": "home.statistics",
+  "pk": 3,
+  "fields": {
+    "created": "2024-12-27T14:08:03.553Z",
+    "updated": "2025-01-28T09:32:01.614Z",
+    "title": "Tamamlanmış proyekt",
+    "number": 18,
+    "file": "home/statistics/TAMAM.PROYEKT.png"
+  }
+},
+{
+  "model": "home.statistics",
+  "pk": 4,
+  "fields": {
+    "created": "2024-12-27T14:08:24.306Z",
+    "updated": "2025-01-28T09:31:19.875Z",
+    "title": "Sifariş",
+    "number": 12,
+    "file": "home/statistics/ORDER.png"
+  }
+},
+{
+  "model": "home.customercomment",
+  "pk": 1,
+  "fields": {
+    "created": "2025-01-18T11:27:49.506Z",
+    "updated": "2025-01-28T13:03:20.995Z",
+    "customer_name": "Vüsal Bədəlov",
+    "location": "Bakı",
+    "profile_image": "customer-profile/_COM2.png",
+    "title": "UX & UI dizayn",
+    "comment": "MediaMarketinq.az platformasından aldığımız UX/UI dizayn xidməti ilə Siğortalı.az saytımızın dizaynını yenilədik və hazırda development prosesindəyik. Frilanserlər müasir trendlərə uyğun dizayn təqdim etmək üçün çox detallı və peşəkar şəkildə çalışdılar.",
+    "rating": 5
+  }
+},
+{
+  "model": "home.customercomment",
+  "pk": 3,
+  "fields": {
+    "created": "2025-01-18T11:29:43.686Z",
+    "updated": "2025-01-28T13:03:07.915Z",
+    "customer_name": "Ecoproduct Azərbaycan",
+    "location": "Bakı",
+    "profile_image": "customer-profile/_COM3.png",
+    "title": "Sayt hazırlanması",
+    "comment": "MediaMarketinq.az platformasından \"e-commerce sayt hazırlanması\" paketi sifariş etdik. Layihəmizi hazırlatdıq və nəticədən razıyıq. Xidmət keyfiyyəti, münasib qiymət və frilanserlərin işə peşəkar yanaşmasıyla bütün tələblərimiz nəzərə alındı və funksional bir sayt təqdim edildi.",
+    "rating": 5
+  }
+},
+{
+  "model": "home.customercomment",
+  "pk": 4,
+  "fields": {
+    "created": "2025-01-18T11:29:53.128Z",
+    "updated": "2025-01-28T13:00:23.918Z",
+    "customer_name": "Dr. Günel Qəmbərova",
+    "location": "Bakı",
+    "profile_image": "customer-profile/_COM1.png",
+    "title": "SMM paketi",
+    "comment": "MediaMarketinq.az platformasından aldığım SMM paketi bir həkim olaraq mənim inkişafımda mühüm rol oynadı və bu rol davam edir. Gələcək peşə fəaliyyətimdə də MediaMarketinq.az dost olaraq yanımda olacaq. Öz sosial şəbəkələrimin idarəsini bu platformaya həvalə etməyə şadam.",
+    "rating": 5
+  }
+},
+{
+  "model": "home.expertssection",
+  "pk": 1,
+  "fields": {
+    "created": "2025-01-23T12:20:11.775Z",
+    "updated": "2025-01-23T12:20:11.775Z",
+    "image": "experts/Group_2186_1.png",
+    "title": "Tanış olun: İstedadlı frilanserlərimiz",
+    "description_top": "Yaradıcılıq gücümüz və sizin tələblərinizə uyğun yüksək keyfiyyətli işlər təqdim etməyə həsr olunmuş peşəkarlar.",
+    "job_count": 100,
+    "description_bottom": "Freelancerlərimiz ilə iş birliyində, siz həmişə keyfiyyətli nəticələrə güvənə bilərsiniz."
+  }
+},
+{
+  "model": "home.contactsection",
+  "pk": 1,
+  "fields": {
+    "created": "2025-01-23T12:37:40.819Z",
+    "updated": "2025-01-28T11:26:50.159Z",
+    "title": "MediaMarketinq",
+    "description": "İş və əmədaş idarəedilməsi platforması",
+    "image_overlay": "home-contact/contact_NzVe8CP.webp"
+  }
+}
+]

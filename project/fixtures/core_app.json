@@ -1,0 +1,18 @@
+[
+{
+  "model": "core.sitesettings",
+  "pk": 1,
+  "fields": {
+    "created": "2025-01-23T14:17:43.645Z",
+    "updated": "2025-01-28T12:48:18.161Z",
+    "site_name": "MediaMarketing",
+    "logo": "logos/MEDIAMarketinq.az.png",
+    "favicon": "favicons/MM.png",
+    "facebook": null,
+    "youtube": null,
+    "instagram": "https://www.instagram.com/mediamarketinq.az",
+    "linkedin": null,
+    "tiktok": null
+  }
+}
+]

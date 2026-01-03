@@ -1,0 +1,5260 @@
+
+[
+{
+  "model": "data.dataprofession",
+  "pk": 1,
+  "fields": {
+    "created": "2024-11-16T13:35:54.332Z",
+    "updated": "2024-11-17T07:51:17.148Z",
+    "title": "Frontend developer",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 2,
+  "fields": {
+    "created": "2024-11-16T13:36:02.684Z",
+    "updated": "2024-11-17T07:51:10.294Z",
+    "title": "Backend developer",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 3,
+  "fields": {
+    "created": "2024-11-17T04:36:19.913Z",
+    "updated": "2024-11-17T07:51:31.807Z",
+    "title": "Marketoloq",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 4,
+  "fields": {
+    "created": "2024-11-17T07:49:39.514Z",
+    "updated": "2024-11-17T07:49:39.514Z",
+    "title": "SMM",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 5,
+  "fields": {
+    "created": "2024-11-17T07:49:52.592Z",
+    "updated": "2024-11-17T07:49:52.592Z",
+    "title": "Qrafik dizayner",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 6,
+  "fields": {
+    "created": "2024-11-17T07:50:06.028Z",
+    "updated": "2024-11-17T07:50:06.028Z",
+    "title": "Qrafik & Motion dizayner",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 7,
+  "fields": {
+    "created": "2024-11-17T07:50:21.519Z",
+    "updated": "2024-11-17T07:50:21.519Z",
+    "title": "Motion dizayner",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 8,
+  "fields": {
+    "created": "2024-11-17T07:50:35.304Z",
+    "updated": "2024-11-17T07:50:35.304Z",
+    "title": "Kontent menecer",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 9,
+  "fields": {
+    "created": "2024-11-17T07:50:48.035Z",
+    "updated": "2024-11-17T07:50:48.035Z",
+    "title": "Kopirayter",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 10,
+  "fields": {
+    "created": "2024-11-17T07:51:00.782Z",
+    "updated": "2024-11-17T07:51:00.782Z",
+    "title": "Targetoloq",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 11,
+  "fields": {
+    "created": "2024-11-17T07:52:08.951Z",
+    "updated": "2024-11-17T07:52:08.951Z",
+    "title": "Rəqəmsal marketinq mütəxəssisi",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 12,
+  "fields": {
+    "created": "2024-11-17T07:52:40.850Z",
+    "updated": "2024-11-17T07:52:40.850Z",
+    "title": "Videoqraf",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 13,
+  "fields": {
+    "created": "2024-11-17T07:52:54.323Z",
+    "updated": "2024-11-17T07:52:54.323Z",
+    "title": "Fotoqraf",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 14,
+  "fields": {
+    "created": "2024-11-17T07:53:13.291Z",
+    "updated": "2024-11-17T07:53:13.291Z",
+    "title": "Videoqraf & Fotoqraf",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 15,
+  "fields": {
+    "created": "2024-11-17T07:53:34.812Z",
+    "updated": "2024-11-17T07:53:34.812Z",
+    "title": "Video montajçı",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 16,
+  "fields": {
+    "created": "2024-11-17T07:53:43.628Z",
+    "updated": "2024-11-17T07:53:43.628Z",
+    "title": "Qrafist",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 17,
+  "fields": {
+    "created": "2024-11-17T07:53:58.018Z",
+    "updated": "2024-11-17T07:53:58.018Z",
+    "title": "Mobil developer",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 18,
+  "fields": {
+    "created": "2024-11-17T07:54:11.273Z",
+    "updated": "2024-11-17T07:54:11.274Z",
+    "title": "UX/UI dizayner",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 20,
+  "fields": {
+    "created": "2024-11-17T07:54:56.306Z",
+    "updated": "2024-11-17T07:54:56.306Z",
+    "title": "Akkaunt menecer",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 21,
+  "fields": {
+    "created": "2024-11-17T07:55:22.962Z",
+    "updated": "2024-11-17T07:55:22.962Z",
+    "title": "Proyekt menecer",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 23,
+  "fields": {
+    "created": "2024-11-17T09:44:17.308Z",
+    "updated": "2024-11-17T09:44:17.308Z",
+    "title": "Mobiloqraf",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 24,
+  "fields": {
+    "created": "2024-11-17T10:34:03.968Z",
+    "updated": "2024-11-17T10:34:03.968Z",
+    "title": "Psixoloq",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 25,
+  "fields": {
+    "created": "2024-11-17T10:34:29.060Z",
+    "updated": "2024-11-17T10:34:29.060Z",
+    "title": "Kouç",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 26,
+  "fields": {
+    "created": "2024-11-17T15:10:45.191Z",
+    "updated": "2024-11-17T15:10:45.191Z",
+    "title": "AI kontent yaradıcısı",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 27,
+  "fields": {
+    "created": "2024-11-17T15:11:04.627Z",
+    "updated": "2024-11-17T15:11:04.627Z",
+    "title": "Seo & Sem",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 28,
+  "fields": {
+    "created": "2024-11-17T17:27:38.065Z",
+    "updated": "2024-11-17T17:27:38.065Z",
+    "title": "İnfluenser",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 29,
+  "fields": {
+    "created": "2024-11-17T17:59:47.548Z",
+    "updated": "2024-11-17T17:59:47.548Z",
+    "title": "Analitik | Excel Expert",
+    "is_active": false
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 30,
+  "fields": {
+    "created": "2024-11-17T18:17:06.088Z",
+    "updated": "2024-11-17T18:17:06.088Z",
+    "title": "Müxbir, səsləndirmə",
+    "is_active": false
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 31,
+  "fields": {
+    "created": "2024-11-17T21:21:58.061Z",
+    "updated": "2024-11-17T21:21:58.061Z",
+    "title": "Data Analitika",
+    "is_active": false
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 32,
+  "fields": {
+    "created": "2024-11-17T21:21:58.074Z",
+    "updated": "2024-11-17T21:21:58.074Z",
+    "title": "Data Science",
+    "is_active": false
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 33,
+  "fields": {
+    "created": "2024-11-18T11:40:20.251Z",
+    "updated": "2024-11-18T11:40:20.251Z",
+    "title": "Aparıcı",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 34,
+  "fields": {
+    "created": "2024-11-18T11:40:29.831Z",
+    "updated": "2024-11-18T11:40:29.831Z",
+    "title": "Model",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 35,
+  "fields": {
+    "created": "2024-11-18T11:40:55.157Z",
+    "updated": "2024-11-18T11:40:55.157Z",
+    "title": "Reklam səsləndirmə",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 36,
+  "fields": {
+    "created": "2024-11-18T11:51:46.209Z",
+    "updated": "2024-11-18T11:51:46.209Z",
+    "title": "IT mütəxəssisi",
+    "is_active": true
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 37,
+  "fields": {
+    "created": "2024-11-23T17:23:18.844Z",
+    "updated": "2024-11-23T17:23:18.844Z",
+    "title": "Menecer",
+    "is_active": false
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 38,
+  "fields": {
+    "created": "2024-12-14T09:11:04.842Z",
+    "updated": "2024-12-14T09:11:04.842Z",
+    "title": "QA Engineer",
+    "is_active": false
+  }
+},
+{
+  "model": "data.dataprofession",
+  "pk": 39,
+  "fields": {
+    "created": "2024-12-23T10:23:04.745Z",
+    "updated": "2024-12-23T10:23:04.745Z",
+    "title": "Restoranlar üçün videoqraf",
+    "is_active": true
+  }
+},
+{
+  "model": "data.datalanguage",
+  "pk": 1,
+  "fields": {
+    "created": "2024-11-16T13:35:23.096Z",
+    "updated": "2024-11-17T07:56:42.565Z",
+    "title": "İngilis dili",
+    "is_active": true
+  }
+},
+{
+  "model": "data.datalanguage",
+  "pk": 2,
+  "fields": {
+    "created": "2024-11-16T13:35:28.632Z",
+    "updated": "2024-11-17T07:56:37.799Z",
+    "title": "Rus dili",
+    "is_active": true
+  }
+},
+{
+  "model": "data.datalanguage",
+  "pk": 5,
+  "fields": {
+    "created": "2024-11-17T07:56:22.901Z",
+    "updated": "2024-11-17T07:56:22.901Z",
+    "title": "Türk dili",
+    "is_active": true
+  }
+},
+{
+  "model": "data.datalanguage",
+  "pk": 6,
+  "fields": {
+    "created": "2024-11-17T07:56:53.241Z",
+    "updated": "2024-11-17T07:56:53.241Z",
+    "title": "Azərbaycan dili",
+    "is_active": true
+  }
+},
+{
+  "model": "data.datalanguage",
+  "pk": 9,
+  "fields": {
+    "created": "2024-11-17T10:54:13.422Z",
+    "updated": "2024-11-17T10:54:13.422Z",
+    "title": "Alman dili",
+    "is_active": false
+  }
+},
+{
+  "model": "data.datalanguage",
+  "pk": 10,
+  "fields": {
+    "created": "2024-11-17T15:34:44.973Z",
+    "updated": "2024-11-17T15:34:44.973Z",
+    "title": "Alman",
+    "is_active": false
+  }
+},
+{
+  "model": "data.datalanguage",
+  "pk": 11,
+  "fields": {
+    "created": "2024-11-18T05:32:34.480Z",
+    "updated": "2024-11-18T05:32:34.481Z",
+    "title": "Koreya dili",
+    "is_active": false
+  }
+},
+{
+  "model": "data.datalanguage",
+  "pk": 12,
+  "fields": {
+    "created": "2024-12-18T00:17:50.081Z",
+    "updated": "2024-12-18T00:17:50.081Z",
+    "title": "alman",
+    "is_active": false
+  }
+},
+{
+  "model": "data.datacategory",
+  "pk": 1,
+  "fields": {
+    "created": "2024-11-23T12:12:26.341Z",
+    "updated": "2024-11-23T12:12:26.341Z",
+    "title": "Restoran SMM - qrafik dizayner"
+  }
+},
+{
+  "model": "data.datacategory",
+  "pk": 2,
+  "fields": {
+    "created": "2024-12-23T10:23:47.416Z",
+    "updated": "2024-12-23T10:23:47.416Z",
+    "title": "Restoranlar üçün videoqraf"
+  }
+},
+{
+  "model": "data.datacategory",
+  "pk": 3,
+  "fields": {
+    "created": "2024-12-23T11:30:42.649Z",
+    "updated": "2024-12-23T11:30:42.649Z",
+    "title": "Restoranlar üçün mobileoqraf"
+  }
+},
+{
+  "model": "data.datacategory",
+  "pk": 4,
+  "fields": {
+    "created": "2024-12-23T11:31:00.079Z",
+    "updated": "2024-12-23T11:31:00.079Z",
+    "title": "Kosmetoloqlar üçün mobileoqraf"
+  }
+},
+{
+  "model": "data.datacategory",
+  "pk": 5,
+  "fields": {
+    "created": "2024-12-23T12:38:45.946Z",
+    "updated": "2024-12-23T12:38:45.946Z",
+    "title": "SMM"
+  }
+},
+{
+  "model": "data.datacategory",
+  "pk": 6,
+  "fields": {
+    "created": "2024-12-23T12:42:24.250Z",
+    "updated": "2024-12-23T12:42:24.250Z",
+    "title": "Dijital marketinq - seo, meta ads"
+  }
+},
+{
+  "model": "data.datacategory",
+  "pk": 7,
+  "fields": {
+    "created": "2024-12-23T12:44:52.128Z",
+    "updated": "2024-12-23T12:44:52.128Z",
+    "title": "Kopirayter"
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 15,
+  "fields": {
+    "created": "2024-11-17T04:36:19.967Z",
+    "updated": "2024-11-17T04:36:19.967Z",
+    "full_name": "Tural Səmədov",
+    "email": "turalsemedov@gmail.com",
+    "phone": "994502420689",
+    "education": "",
+    "experience": "12 il",
+    "price": "Xxx",
+    "portfolio": "https://www.instagram.com/vrproduction.az?igsh=bmpwOWE0d200anBi",
+    "file": "",
+    "message": "Test",
+    "categories": [],
+    "professions": [
+      3
+    ],
+    "languages": []
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 17,
+  "fields": {
+    "created": "2024-11-17T09:01:49.221Z",
+    "updated": "2024-11-17T09:01:49.221Z",
+    "full_name": "Tural Səmədov",
+    "email": "turalsemedov@gmail.com",
+    "phone": "994502420689",
+    "education": "",
+    "experience": "12 il",
+    "price": "0000",
+    "portfolio": "",
+    "file": "data-user/protfolio/6891259e-73ca-4b82-ba5f-27b928f4e9c0.pdf",
+    "message": "Test2",
+    "categories": [],
+    "professions": [
+      21
+    ],
+    "languages": [
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 18,
+  "fields": {
+    "created": "2024-11-17T09:38:30.526Z",
+    "updated": "2024-11-17T09:38:30.526Z",
+    "full_name": "Zarina Oruczada",
+    "email": "zarinaorudjevaa@gmail.com",
+    "phone": "994504702424",
+    "education": "Bakı Dövlət Universiteti",
+    "experience": "1 il",
+    "price": "",
+    "portfolio": "https://www.behance.net/zarinaoruczada",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 19,
+  "fields": {
+    "created": "2024-11-17T09:45:32.204Z",
+    "updated": "2024-11-17T09:45:32.204Z",
+    "full_name": "Mədinə Əliyeva",
+    "email": "eliyevamedine201@gmail.com",
+    "phone": "994557592312",
+    "education": "",
+    "experience": "",
+    "price": "50",
+    "portfolio": "https://www.instagram.com/madinalimedia/profilecard/?igsh=MXQ5Mzg4azEyZDhiNg==",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      7,
+      14,
+      15
+    ],
+    "languages": [
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 20,
+  "fields": {
+    "created": "2024-11-17T09:45:50.111Z",
+    "updated": "2024-11-17T09:45:50.111Z",
+    "full_name": "Arzu Tarverdiyeva",
+    "email": "arzunt@code.edu.az",
+    "phone": "994502274040",
+    "education": "Naxçıvan Dövlət Universiteti, Code Academy",
+    "experience": "2 ildən çoxdur",
+    "price": "Hər iş üçün fərqlidir",
+    "portfolio": "https://www.behance.net/trvrdyvaarzu",
+    "file": "data-user/protfolio/a12bbae2-dfb3-42b5-b433-3910ed8e3c11.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      5
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 21,
+  "fields": {
+    "created": "2024-11-17T09:46:41.793Z",
+    "updated": "2024-11-17T09:46:41.793Z",
+    "full_name": "Aytac Vəliyeva",
+    "email": "aytaj.valiyeva.career@gmail.com",
+    "phone": "994508005285",
+    "education": "Bakı Ali Neft Məktəbi, Kimya mühəndisliyi",
+    "experience": "UX/UI Designer - NANO Technology, Allin Fund, Flex 121",
+    "price": "450-700",
+    "portfolio": "https://www.figma.com/file/RAAu6q7Ibi16VU7PVc171g/Portfolio-Aytaj-Valiyeva?type=design&node-id=1%3A2&mode=design&t=h4z0DLqP8ZH3bGYP-1",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 22,
+  "fields": {
+    "created": "2024-11-17T09:58:30.276Z",
+    "updated": "2024-11-17T09:58:30.276Z",
+    "full_name": "Fatimə Hüseynova",
+    "email": "huseynovafatime790@gmail.com",
+    "phone": "994705987626",
+    "education": "Rabitə və İnformasiya Texnologiyaları üzrə Bakı Dövlət Peşə Təhsil Mərkəzi / Kompüter üzrə operator, dizayner",
+    "experience": "1il",
+    "price": "20azn",
+    "portfolio": "https://www.behance.net/fatimhuseynova",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      5
+    ],
+    "languages": [
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 23,
+  "fields": {
+    "created": "2024-11-17T10:00:31.227Z",
+    "updated": "2024-11-17T10:00:31.227Z",
+    "full_name": "Azər Hacıyev",
+    "email": "gadzievazer12@gmail.com",
+    "phone": "994508978846",
+    "education": "Azərbaycan Dövlət Neft və Sənaye universiteti Energetika mühəndisliyi(ingiliscə)",
+    "experience": "1 il dən çoxdur ki, frilans işlərlə məşğulam.",
+    "price": "5,10,15,20",
+    "portfolio": "",
+    "file": "data-user/protfolio/b99bde0d-91a6-4188-805e-d6123904908c.jpeg",
+    "message": "Yuxarıda hazırladığım postları qeyd etmişəm.",
+    "categories": [],
+    "professions": [
+      4,
+      5
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 24,
+  "fields": {
+    "created": "2024-11-17T10:04:01.962Z",
+    "updated": "2024-11-17T10:04:01.962Z",
+    "full_name": "Bənövşə Əlimova",
+    "email": "benovsaalimova@gmail.com",
+    "phone": "994508604261",
+    "education": "Azərbaycan Texniki Universiteti/ Sistem mühəndisliyi",
+    "experience": "1 il",
+    "price": "400",
+    "portfolio": "https://www.behance.net/Banovsha",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 25,
+  "fields": {
+    "created": "2024-11-17T10:29:01.387Z",
+    "updated": "2024-11-17T10:29:01.387Z",
+    "full_name": "Xəyalə Şirinova",
+    "email": "khayalashirinova7@gmail.com",
+    "phone": "994556533484",
+    "education": "Menecment, UNEC",
+    "experience": "1 il",
+    "price": "Dizayna görə dəyişir",
+    "portfolio": "https://www.behance.net/khayalashirinova",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      5
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 26,
+  "fields": {
+    "created": "2024-11-17T10:32:15.243Z",
+    "updated": "2024-11-17T10:32:15.243Z",
+    "full_name": "Farida Imamali",
+    "email": "imamalifarida@gmail.com",
+    "phone": "994702032016",
+    "education": "BDU- Geologiya fakültəsi",
+    "experience": "Soft Agency - SMM, MarkFactory - Project manager, Gossip Brands Avenue - Sales Manager",
+    "price": "500-1000, iş öhdəliyindən asılıdır.",
+    "portfolio": "",
+    "file": "data-user/protfolio/53404f82-93a7-4075-b443-6389d1e36608.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      4,
+      20,
+      21
+    ],
+    "languages": [
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 27,
+  "fields": {
+    "created": "2024-11-17T10:32:15.412Z",
+    "updated": "2024-11-17T10:32:15.412Z",
+    "full_name": "Farida Imamali",
+    "email": "imamalifarida@gmail.com",
+    "phone": "994702032016",
+    "education": "BDU- Geologiya fakültəsi",
+    "experience": "Soft Agency - SMM, MarkFactory - Project manager, Gossip Brands Avenue - Sales Manager",
+    "price": "500-1000, iş öhdəliyindən asılıdır.",
+    "portfolio": "",
+    "file": "data-user/protfolio/13e24818-587a-4983-9466-7a6ff2afef8a.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      4,
+      20,
+      21
+    ],
+    "languages": [
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 28,
+  "fields": {
+    "created": "2024-11-17T10:45:49.036Z",
+    "updated": "2024-11-17T10:45:49.036Z",
+    "full_name": "Fərid Xıdırov",
+    "email": "faridxidirov@mail.ru",
+    "phone": "994504021221",
+    "education": "",
+    "experience": "",
+    "price": "",
+    "portfolio": "https://www.behance.net/faridkhidirov",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 29,
+  "fields": {
+    "created": "2024-11-17T10:49:55.848Z",
+    "updated": "2024-11-17T10:49:55.848Z",
+    "full_name": "Rəvan İsmayılov",
+    "email": "rvanismayilov70@gmail.com",
+    "phone": "994703041410",
+    "education": "Kompüter mühəndisliyi(tədris ingilis dilində), ADNSU",
+    "experience": "1.5 il",
+    "price": "15",
+    "portfolio": "http://linkedin.com/in/rəvan-ismayilov",
+    "file": "data-user/protfolio/c4156673-7c9e-431b-bf9e-015608065a34.pdf",
+    "message": "Salam, İş başına qiymət proyektin həcmindən asılı olaraq dəyişir. \n https://github.com/RavanIsmayilov",
+    "categories": [],
+    "professions": [
+      1
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 30,
+  "fields": {
+    "created": "2024-11-17T10:50:30.885Z",
+    "updated": "2024-11-17T10:50:30.885Z",
+    "full_name": "Fidan Tomarova",
+    "email": "fidan.tomarova85@gmail.com",
+    "phone": "994556590323",
+    "education": "Information Technologies(eng), Azerbaijan Architecture and Construction University",
+    "experience": "Less than 1 year",
+    "price": "600 AZN",
+    "portfolio": "",
+    "file": "data-user/protfolio/f98addf8-8d8e-4eb7-99c7-d83e420d1c8e.pdf",
+    "message": ".NET Developer and junior IT student at Azerbaijan Architecture and Construction University. As a Backend Developer, I work with C# and .NET, and I have experience in MVC/API projects, and MSSQL. Additionally, I am proficient in HTML & CSS, have some knowledge of JavaScript, Ajax, jQuery, and can work with Bootstrap.\nThrough my university studies, I have gained skills in Python, C++, SQLite, MATHCAD, and MATLAB, and I am proficient in MS Office. My language skills include B2 (Upper Intermediate) in English and A (Elementary) level in German and French. I am fluent in Turkish.\nIn terms of interpersonal skills, I possess leadership qualities, friendliness, critical thinking, and problem-solving abilities. I am punctual, responsible, and an effective timekeeper, especially in teamwork settings. Planning and responsibility are crucial to me.",
+    "categories": [],
+    "professions": [
+      2
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 31,
+  "fields": {
+    "created": "2024-11-17T10:53:06.726Z",
+    "updated": "2024-11-17T10:53:06.726Z",
+    "full_name": "Vüsal Alaylı",
+    "email": "vusalalayli1@gmail.com",
+    "phone": "994709707038",
+    "education": "Azərbaycan Dövlət İqtisad Universiteti",
+    "experience": "1-1.5 il",
+    "price": "",
+    "portfolio": "https://www.linkedin.com/in/vusal-alayli/",
+    "file": "data-user/protfolio/ff545039-340a-4154-8af4-cd75e8b0b761.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      2
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 32,
+  "fields": {
+    "created": "2024-11-17T10:54:13.436Z",
+    "updated": "2024-11-17T10:54:13.436Z",
+    "full_name": "Parvin Shirinova",
+    "email": "pervinsirinova2@gmail.com",
+    "phone": "994558418978",
+    "education": "Riyaziyyat ve Informatika, Biznes Informatikasi, Frontend Devoloper",
+    "experience": "",
+    "price": "",
+    "portfolio": "https://github.com/Pervin32",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      1
+    ],
+    "languages": [
+      1,
+      5,
+      6,
+      9
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 33,
+  "fields": {
+    "created": "2024-11-17T11:02:01.260Z",
+    "updated": "2024-11-17T11:02:01.260Z",
+    "full_name": "Nərmin Cəfərova",
+    "email": "jafarova.narmin08@gmail.com",
+    "phone": "994508611069",
+    "education": "Baki Dovlet Universiteti",
+    "experience": "5il",
+    "price": "15 azn",
+    "portfolio": "",
+    "file": "data-user/protfolio/f3d4d0a3-dae6-4238-8c21-4ddfdf701e9e.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      2
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 34,
+  "fields": {
+    "created": "2024-11-17T11:05:00.944Z",
+    "updated": "2024-11-17T11:05:00.944Z",
+    "full_name": "Mina Guliyeva",
+    "email": "minaquliyeva01@gmail.com",
+    "phone": "994504217792",
+    "education": "UNEC, Marketing",
+    "experience": "1.5",
+    "price": "8$",
+    "portfolio": "",
+    "file": "data-user/protfolio/6a327f8a-fa6a-417b-96b8-9d9363f0d137.pdf",
+    "message": "Salam, iş başına qiymet saatlıq olaraq nəzərdə tutulub.",
+    "categories": [],
+    "professions": [
+      4,
+      9,
+      11
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 35,
+  "fields": {
+    "created": "2024-11-17T11:10:49.903Z",
+    "updated": "2024-11-17T11:10:49.903Z",
+    "full_name": "Aysun Feyzullayeva",
+    "email": "aysun.feyzullayeva7@gmail.com",
+    "phone": "994706440334",
+    "education": "Xxx",
+    "experience": "Xxx",
+    "price": "200000",
+    "portfolio": "https://www.behance.net/aysunfeyzull1",
+    "file": "",
+    "message": "Uğur olsunnn",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      2,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 36,
+  "fields": {
+    "created": "2024-11-17T11:18:14.231Z",
+    "updated": "2024-11-17T11:18:14.231Z",
+    "full_name": "Aişə Vəliyeva",
+    "email": "aaishatbs@gmail.com",
+    "phone": "994504532214",
+    "education": "Xəzər Univeristeti- Marketinq ( 91 GPA) Bakalavr məzun",
+    "experience": "The Body Shop- Marketing specialist",
+    "price": "",
+    "portfolio": "",
+    "file": "data-user/protfolio/c1d10ad9-d581-4748-b996-5f462c486f05.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      3,
+      4,
+      8
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 37,
+  "fields": {
+    "created": "2024-11-17T11:32:33.102Z",
+    "updated": "2024-11-17T11:32:33.102Z",
+    "full_name": "Lalə Qasımlı",
+    "email": "lale.qasimli2118@gmail.com",
+    "phone": "994513107859",
+    "education": "Bakı Dövlət Universiteti",
+    "experience": "5 ilə yaxın",
+    "price": "İş yükünə əsasən qiymət təyin edilir",
+    "portfolio": "https://www.instagram.com/turkiyede_tibbi_praktika?igsh=d25ubjI0bHRzdzJr",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      4,
+      8,
+      9,
+      10,
+      11,
+      20
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 38,
+  "fields": {
+    "created": "2024-11-17T11:34:41.536Z",
+    "updated": "2024-11-17T11:34:41.536Z",
+    "full_name": "Nərmin Tomarova",
+    "email": "tmrva621@gmail.com",
+    "phone": "994554138226",
+    "education": "İnformasiya Texnologiyaları, Azərbaycan Memarlıq və İnşaat Universiteti",
+    "experience": "Peşəkar olaraq, ITBrains Academy-də C# .NET Backend Developer kimi tam funksional bir mebel mağazası vebsaytı dizayn edib qurmuşam. Bu layihəyə onlayn ödənişlər, istifadəçi panelləri və alış-veriş səbəti kimi funksiyalar daxil idi. Hal-hazırda Baku Design Academy və ITBrains Academy-nin birgə layihəsi olan MVP modulunda Backend Developer kimi çalışaraq mənzillərin idarəedilməsini asanlaşdırmaq üçün modul hazırlayıram. Bakı Dizayn Akademiyasındakı təcrübə müddətim isə layihə əsaslı real iş mühitində backend bacarıqlarımı daha da gücləndirib.",
+    "price": "500",
+    "portfolio": "",
+    "file": "data-user/protfolio/97d19fdd-483d-4140-be77-daf0176f81f0.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      2
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 39,
+  "fields": {
+    "created": "2024-11-17T11:34:42.418Z",
+    "updated": "2024-11-17T11:34:42.418Z",
+    "full_name": "Nərmin Tomarova",
+    "email": "tmrva621@gmail.com",
+    "phone": "994554138226",
+    "education": "İnformasiya Texnologiyaları, Azərbaycan Memarlıq və İnşaat Universiteti",
+    "experience": "Peşəkar olaraq, ITBrains Academy-də C# .NET Backend Developer kimi tam funksional bir mebel mağazası vebsaytı dizayn edib qurmuşam. Bu layihəyə onlayn ödənişlər, istifadəçi panelləri və alış-veriş səbəti kimi funksiyalar daxil idi. Hal-hazırda Baku Design Academy və ITBrains Academy-nin birgə layihəsi olan MVP modulunda Backend Developer kimi çalışaraq mənzillərin idarəedilməsini asanlaşdırmaq üçün modul hazırlayıram. Bakı Dizayn Akademiyasındakı təcrübə müddətim isə layihə əsaslı real iş mühitində backend bacarıqlarımı daha da gücləndirib.",
+    "price": "500",
+    "portfolio": "",
+    "file": "data-user/protfolio/c6346b20-0199-429e-a5fd-a9cc99153628.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      2
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 40,
+  "fields": {
+    "created": "2024-11-17T11:37:31.673Z",
+    "updated": "2024-11-17T11:37:31.673Z",
+    "full_name": "Ruslan  Səfərov",
+    "email": "ruslansfrov236@gmail.com",
+    "phone": "994508767438",
+    "education": "Azərbaycan Dövlət Neft və Sənaye Universitetinin nəzdində Sənaye və Texnologiya Kolleci , IT",
+    "experience": "6",
+    "price": "700",
+    "portfolio": "https://github.com/ruslansfrov236",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      1,
+      2
+    ],
+    "languages": [
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 41,
+  "fields": {
+    "created": "2024-11-17T11:56:19.422Z",
+    "updated": "2024-11-17T11:56:19.422Z",
+    "full_name": "Namazova Fargana",
+    "email": "namazovafargana@gmail.com",
+    "phone": "994553596942",
+    "education": "Baku Design Centr.UX/UI Designer",
+    "experience": "Yoxdur",
+    "price": "500 azn",
+    "portfolio": "https://www.behance.net/fargananamazova_",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 42,
+  "fields": {
+    "created": "2024-11-17T12:05:03.337Z",
+    "updated": "2024-11-17T12:05:03.337Z",
+    "full_name": "Fidan Hesenova",
+    "email": "eyvazlifidan20@gmail.com",
+    "phone": "994507190119",
+    "education": "Bakı Dövlət Universiteti, Riyaziyyat ixtisası",
+    "experience": "İdTech Academydə proyekt meneceri",
+    "price": "",
+    "portfolio": "",
+    "file": "data-user/protfolio/1bbe1f02-bf33-46fa-903e-943992f6932b.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      2,
+      4,
+      8,
+      9,
+      21
+    ],
+    "languages": [
+      1,
+      2,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 43,
+  "fields": {
+    "created": "2024-11-17T12:05:04.172Z",
+    "updated": "2024-11-17T12:05:04.172Z",
+    "full_name": "Fidan Hesenova",
+    "email": "eyvazlifidan20@gmail.com",
+    "phone": "994507190119",
+    "education": "Bakı Dövlət Universiteti, Riyaziyyat ixtisası",
+    "experience": "İdTech Academydə proyekt meneceri",
+    "price": "",
+    "portfolio": "",
+    "file": "data-user/protfolio/73b4a1fc-6e2f-4c67-bbb4-b3141e3ae5e5.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      2,
+      4,
+      8,
+      9,
+      21
+    ],
+    "languages": [
+      1,
+      2,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 44,
+  "fields": {
+    "created": "2024-11-17T12:12:01.195Z",
+    "updated": "2024-11-17T12:12:01.195Z",
+    "full_name": "Məhəmməd kamilov",
+    "email": "mhmmdkamilov50@gmail.com",
+    "phone": "994505746774",
+    "education": "Komputer muhəndisliyi  xəzər universiteti",
+    "experience": "Azermash, kiber təhlukəsizlik platformasi",
+    "price": "300-400 azn",
+    "portfolio": "",
+    "file": "data-user/protfolio/d600bc5d-5f48-427a-a845-dc4cc8ad2cf8.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      1
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 45,
+  "fields": {
+    "created": "2024-11-17T12:22:41.761Z",
+    "updated": "2024-11-17T12:22:41.762Z",
+    "full_name": "Səbuhi Sarıyev",
+    "email": "prestgg56@gmail.com",
+    "phone": "9944070592",
+    "education": "Komputer Mühəndisliyi",
+    "experience": "4+ ay İş təcrübəsi",
+    "price": "",
+    "portfolio": "https://prestgg.netlify.app",
+    "file": "data-user/protfolio/d3837454-a623-446c-af7a-b36fee0698e7.jpeg",
+    "message": "",
+    "categories": [],
+    "professions": [
+      1,
+      2
+    ],
+    "languages": [
+      1,
+      2
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 46,
+  "fields": {
+    "created": "2024-11-17T12:23:33.419Z",
+    "updated": "2024-11-17T12:23:33.419Z",
+    "full_name": "Elmin Əkbərov",
+    "email": "ekberovelmin@gmail.com",
+    "phone": "994506214511",
+    "education": "Baku State University,Div Academy",
+    "experience": "1,5",
+    "price": "500-600",
+    "portfolio": "https://portfolio-elmin.vercel.app/",
+    "file": "",
+    "message": "Salam, mən Elmin, 1 ildən artıq təcrübəyə malik bir front-end developerəm. Hal-hazırda React, Next.js və Firebase kimi texnologiyalarda müəyyən qədər bilikə sahibəm.\n\nKod yazmaqla yanaşı, layihələrin təkmilləşdirilməsi və effektiv komanda işi üçün müxtəlif alətlərlə işləmişəm. Web development sahəsində daimi yeniliklərə açığam.Əsas məqsədim müasir və funksional veb tətbiqlər yaratmaqdır.",
+    "categories": [],
+    "professions": [
+      1
+    ],
+    "languages": [
+      1,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 47,
+  "fields": {
+    "created": "2024-11-17T12:30:43.107Z",
+    "updated": "2024-11-17T12:30:43.108Z",
+    "full_name": "Kanan Nasibov",
+    "email": "nasibovkanan914@gmail.com",
+    "phone": "994559148424",
+    "education": "UNEC, Code Academy, Techmark",
+    "experience": "4+ il",
+    "price": "Ayliq 300-400 azn",
+    "portfolio": "",
+    "file": "data-user/protfolio/e3741092-eed9-420a-b99b-21a9eed2c628.pdf",
+    "message": "Sizlərə CodeON komandası olaraq Rəqəmsal Marketinq xidmətləri təklif edirik. \n\n- SEO\n- SMM\n- Google və YouTube reklamı\n- Vebsayt yaradılması\n\nQiymətlər isə olduqca münasibdir! Bizimlə niyə işləyəsiniz? \n\nBiz müştərilərimizin bütün istəklərini edən, əlavə qeydlərini isə ödənişsiz edən komandayıq. Müştərilərnən tez-tez görüşən və istəkləri qeyd aparan komandayıq. Ən böyük fərqimiz isə müştərinin mesajını 5 dəqiqə içində cavablayıb və həllini edirik🙏",
+    "categories": [],
+    "professions": [
+      11
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 48,
+  "fields": {
+    "created": "2024-11-17T12:30:49.104Z",
+    "updated": "2024-11-17T12:30:49.105Z",
+    "full_name": "Kanan Nasibov",
+    "email": "nasibovkanan914@gmail.com",
+    "phone": "994559148424",
+    "education": "UNEC, Code Academy, Techmark",
+    "experience": "4+ il",
+    "price": "Ayliq 300-400 azn",
+    "portfolio": "",
+    "file": "data-user/protfolio/52714623-60af-4fcc-97c0-c3a0c4482d86.pdf",
+    "message": "Sizlərə CodeON komandası olaraq Rəqəmsal Marketinq xidmətləri təklif edirik. \n\n- SEO\n- SMM\n- Google və YouTube reklamı\n- Vebsayt yaradılması\n\nQiymətlər isə olduqca münasibdir! Bizimlə niyə işləyəsiniz? \n\nBiz müştərilərimizin bütün istəklərini edən, əlavə qeydlərini isə ödənişsiz edən komandayıq. Müştərilərnən tez-tez görüşən və istəkləri qeyd aparan komandayıq. Ən böyük fərqimiz isə müştərinin mesajını 5 dəqiqə içində cavablayıb və həllini edirik🙏",
+    "categories": [],
+    "professions": [
+      11
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 49,
+  "fields": {
+    "created": "2024-11-17T12:38:34.260Z",
+    "updated": "2024-11-17T12:38:34.261Z",
+    "full_name": "Vəsilə Mahmudova",
+    "email": "vasilamhmdv@gmail.com",
+    "phone": "994506314556",
+    "education": "1. Baku Design Center",
+    "experience": "",
+    "price": "Verilən işdən asılı olaraq dəyişə bilər.",
+    "portfolio": "https://www.behance.net/vasilamahmudova",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 50,
+  "fields": {
+    "created": "2024-11-17T12:39:23.883Z",
+    "updated": "2024-11-17T12:39:23.883Z",
+    "full_name": "Vəsilə Mahmudova",
+    "email": "vasilamhmdv@gmail.com",
+    "phone": "994506314556",
+    "education": "",
+    "experience": "",
+    "price": "Verilən işdən asılı olaraq dəyişə bilər.",
+    "portfolio": "https://www.behance.net/vasilamahmudova",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 51,
+  "fields": {
+    "created": "2024-11-17T12:42:00.991Z",
+    "updated": "2024-11-17T12:42:00.991Z",
+    "full_name": "Vəsilə Mahmudova",
+    "email": "vasilamhmdv@gmail.com",
+    "phone": "994506314556",
+    "education": "Baku Design Center - UX/UI Designer",
+    "experience": "Hal-hazırda SABAH.HUB tərkibində Inroll adlı startupda UX Designer olaraq çalışıram.",
+    "price": "Verilən işdən asılı olaraq dəyişə bilər.",
+    "portfolio": "https://www.behance.net/vasilamahmudova",
+    "file": "",
+    "message": "Məlumatları doldurarkən problem yaşadığım üçün bir neçə dəfə göndərməli oldum.",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 52,
+  "fields": {
+    "created": "2024-11-17T13:10:49.841Z",
+    "updated": "2024-11-17T13:10:49.841Z",
+    "full_name": "Nurlan əmənov",
+    "email": "nurlan.mnv@div.edu.az",
+    "phone": "994703421512",
+    "education": "Div academya",
+    "experience": "1il den az",
+    "price": "200",
+    "portfolio": "https://www.linkedin.com/in/nurlan-emenov-933890300?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
+    "file": "data-user/protfolio/d1d32eb9-7fcc-4a84-a78a-7e4fddf19125.pdf",
+    "message": "Mən Nurlan front end developerem,Əsasən Bir çox texnalogiyalarla tanışam Həm front hemde digər sahələrlə",
+    "categories": [],
+    "professions": [
+      1
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 53,
+  "fields": {
+    "created": "2024-11-17T13:59:52.366Z",
+    "updated": "2024-11-17T13:59:52.366Z",
+    "full_name": "Tamara Dadaşova",
+    "email": "tamaradadashova07@gmail.com",
+    "phone": "994702545707",
+    "education": "Bakı Dizayn Akademiyası",
+    "experience": "1 ildən 3 ilə qədər",
+    "price": "50 azn",
+    "portfolio": "https://www.behance.net/tamaradadashova",
+    "file": "",
+    "message": "Brendiniz üçün kreativ dizayn xidmətləri!\nQrafik dizayn: Loqo, poster, sosial media postları \nMotion dizayn: Animasiya, video qrafiklər, reklam klipləri və s.\nPeşəkar yanaşma və unikal həllərlə brendinizi fərqləndirin!",
+    "categories": [],
+    "professions": [
+      6
+    ],
+    "languages": [
+      1,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 54,
+  "fields": {
+    "created": "2024-11-17T14:51:14.446Z",
+    "updated": "2024-11-17T14:51:14.446Z",
+    "full_name": "Shabnam İbrahimova",
+    "email": "shebrhmvaa13@gmail.com",
+    "phone": "994505362431",
+    "education": "Computer Engineering - ADNSU , SABAH",
+    "experience": "Graphic , Veb dizayn, SMM - ROCB Europe,",
+    "price": "100 - 500",
+    "portfolio": "",
+    "file": "data-user/protfolio/221e4dd1-6582-487a-bfdd-47f08496f082.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      4,
+      5,
+      8,
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 55,
+  "fields": {
+    "created": "2024-11-17T14:51:14.632Z",
+    "updated": "2024-11-17T14:51:14.632Z",
+    "full_name": "Shabnam İbrahimova",
+    "email": "shebrhmvaa13@gmail.com",
+    "phone": "994505362431",
+    "education": "Computer Engineering - ADNSU , SABAH",
+    "experience": "Graphic , Veb dizayn, SMM - ROCB Europe,",
+    "price": "100 - 500",
+    "portfolio": "",
+    "file": "data-user/protfolio/09c70020-581a-43cc-9235-89ebc55bec14.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      4,
+      5,
+      8,
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 56,
+  "fields": {
+    "created": "2024-11-17T14:51:14.705Z",
+    "updated": "2024-11-17T14:51:14.706Z",
+    "full_name": "Shabnam İbrahimova",
+    "email": "shebrhmvaa13@gmail.com",
+    "phone": "994505362431",
+    "education": "Computer Engineering - ADNSU , SABAH",
+    "experience": "Graphic , Veb dizayn, SMM - ROCB Europe,",
+    "price": "100 - 500",
+    "portfolio": "",
+    "file": "data-user/protfolio/ef3ce3e6-23a4-4d62-8c23-473a6bdd1df3.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      4,
+      5,
+      8,
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 57,
+  "fields": {
+    "created": "2024-11-17T15:15:22.781Z",
+    "updated": "2024-11-17T15:15:22.781Z",
+    "full_name": "Nərgiz Şükürlü",
+    "email": "nargizshukurlu99@gmail.com",
+    "phone": "994516910811",
+    "education": "Code Academy, UX/UI Dizayn",
+    "experience": "",
+    "price": "150",
+    "portfolio": "https://www.behance.net/nargizsh",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 58,
+  "fields": {
+    "created": "2024-11-17T15:34:45.037Z",
+    "updated": "2024-11-17T15:34:45.037Z",
+    "full_name": "Gülxar Məcidova",
+    "email": "gulkhar.majidova@gmail.com",
+    "phone": "994773454294",
+    "education": "Hüquq, Naxçıvan Dövlət Universiteti",
+    "experience": "2 il",
+    "price": "",
+    "portfolio": "",
+    "file": "data-user/protfolio/8f3a8f7f-768e-443b-a6c5-1e084f296fdf.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6,
+      10
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 59,
+  "fields": {
+    "created": "2024-11-17T15:41:37.518Z",
+    "updated": "2024-11-17T15:41:37.518Z",
+    "full_name": "Qabil Tağızadə",
+    "email": "gabiltagizade@gmail.com",
+    "phone": "994554351907",
+    "education": "UNEC",
+    "experience": "5 il",
+    "price": "20 Azn",
+    "portfolio": "https://www.behance.net/gabiltagizade",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      3,
+      4,
+      8,
+      9,
+      10,
+      11
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 60,
+  "fields": {
+    "created": "2024-11-17T15:49:24.380Z",
+    "updated": "2024-11-17T15:49:24.380Z",
+    "full_name": "Sadiq Jafarli",
+    "email": "sadiqcafarli2020@gmail.com",
+    "phone": "994554150074",
+    "education": "Bakı dövlət universiteti Coğrafiya",
+    "experience": "İş təcrübəm var",
+    "price": "100",
+    "portfolio": "",
+    "file": "data-user/protfolio/1d717856-4e46-4af2-8468-c160cdc72803.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      1,
+      17,
+      26
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 61,
+  "fields": {
+    "created": "2024-11-17T16:25:24.508Z",
+    "updated": "2024-11-17T16:25:24.508Z",
+    "full_name": "Xanağa Aslanlı",
+    "email": "khanaga1996@gmail.com",
+    "phone": "994558646606",
+    "education": "Ali",
+    "experience": "Var",
+    "price": "300-500 AZN",
+    "portfolio": "",
+    "file": "data-user/protfolio/267463ff-0664-4801-9fbc-cb10438e427b.jpeg",
+    "message": "",
+    "categories": [],
+    "professions": [
+      3,
+      4,
+      8,
+      9,
+      10,
+      11,
+      27
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 62,
+  "fields": {
+    "created": "2024-11-17T16:30:15.500Z",
+    "updated": "2024-11-17T16:30:15.501Z",
+    "full_name": "Nurusova lale",
+    "email": "nurushovalala@gmail.com",
+    "phone": "994515946923",
+    "education": "",
+    "experience": "1 il",
+    "price": "20 azn",
+    "portfolio": "https://www.behance.net/3fba6db1",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      5
+    ],
+    "languages": []
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 63,
+  "fields": {
+    "created": "2024-11-17T16:47:27.157Z",
+    "updated": "2024-11-17T16:47:27.157Z",
+    "full_name": "Nəzrin Bəyindikli",
+    "email": "nazrinbeyindikli@gmail.com",
+    "phone": "994502995349",
+    "education": "Rəssam, UX/Ui dizayner",
+    "experience": "Yoxdur",
+    "price": "",
+    "portfolio": "https://www.behance.net/nazrinbayindikli",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 64,
+  "fields": {
+    "created": "2024-11-17T16:53:51.344Z",
+    "updated": "2024-11-17T16:53:51.344Z",
+    "full_name": "Aydan Mehdizadə",
+    "email": "aydanmehdizad@gmail.com",
+    "phone": "994556696744",
+    "education": "Qərbi Kaspi Universiteti - Beynəlxalq münasibətlər",
+    "experience": "5 il",
+    "price": "50 azn",
+    "portfolio": "https://www.behance.net/nadyamehdizade",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      5
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 65,
+  "fields": {
+    "created": "2024-11-17T16:55:27.136Z",
+    "updated": "2024-11-17T16:55:27.136Z",
+    "full_name": "Allahverdiyev Allahverdi",
+    "email": "alim.allahverdiyev19900@gmail.com",
+    "phone": "994555826819",
+    "education": "TV operator",
+    "experience": "12 il TV  Xəzər TV  ARBTv  ATV",
+    "price": "Aylıq 600+",
+    "portfolio": "",
+    "file": "data-user/protfolio/ffdd8818-aeca-4484-91cd-fb8dac85bb0b.jpeg",
+    "message": "",
+    "categories": [],
+    "professions": [
+      12
+    ],
+    "languages": [
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 66,
+  "fields": {
+    "created": "2024-11-17T17:06:54.039Z",
+    "updated": "2024-11-17T17:06:54.040Z",
+    "full_name": "Sərdarova Nəcibə",
+    "email": "najibasardarova@gmail.com",
+    "phone": "994514106996",
+    "education": "Azərbaycan Texniki Universiteti İxtisas:Marketinq",
+    "experience": "İİTKM-1il müddətində maliyyə üzrə analitik (təcrübəçi)",
+    "price": "50",
+    "portfolio": "",
+    "file": "data-user/protfolio/d5f0f5d5-a762-4f82-adce-fe8c02eaf13d.vnd.openxmlformats-officed_zqUnyne.document",
+    "message": "Mənim bu sahədə yeni olduğum yəqinki aydındır ,hazırda DİV academydə təhsil alıram universitet təhsilimdə davam edir .Sadəcə şansımı yoxladım .\nƏgər baxmısınızsa təşəkkür edirəm",
+    "categories": [],
+    "professions": [
+      9
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 67,
+  "fields": {
+    "created": "2024-11-17T17:11:37.167Z",
+    "updated": "2024-11-17T17:11:37.167Z",
+    "full_name": "Arzu Salman",
+    "email": "arzuselman7@gmail.com",
+    "phone": "994774522422",
+    "education": "Western Caspian University/Diplomacy, European Institute of Leadership & Management/Leadership",
+    "experience": "8 illik Marketinq təcrübəsi",
+    "price": "",
+    "portfolio": "http://linkedin.com/in/arzu-salman-9b8791199",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      3
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 68,
+  "fields": {
+    "created": "2024-11-17T17:12:07.852Z",
+    "updated": "2024-11-17T17:12:07.852Z",
+    "full_name": "Aytən Əliyeva",
+    "email": "aytieliyeva@gmail.com",
+    "phone": "994507909686",
+    "education": "Ali təhsil: Bakı dövlət universiteti (Tarix)",
+    "experience": "",
+    "price": "",
+    "portfolio": "",
+    "file": "data-user/protfolio/81e65147-486b-40a7-8b72-adeafa6abd49.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      4,
+      8,
+      9
+    ],
+    "languages": [
+      1
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 69,
+  "fields": {
+    "created": "2024-11-17T17:15:44.067Z",
+    "updated": "2024-11-17T17:15:44.067Z",
+    "full_name": "Aytən Əliyeva",
+    "email": "aytieliyeva@gmail.com",
+    "phone": "994507909686",
+    "education": "Ali təhsil: Bakı dövlət universiteti (Tarix)",
+    "experience": "Hədəf şirkətlər qrupu - Sosial Media Meneceri ( 01.09.2024 - davam edir)",
+    "price": "Dəyişkənlik göstərir",
+    "portfolio": "",
+    "file": "data-user/protfolio/4bcf43b3-3265-48b4-bd06-b208507c1e02.pdf",
+    "message": "2ci dəfə müraciət edirəm, ilk müraciətim tam doldurulmamış səhvən göndərildi. Diqqətiniz üçün öncədən təşəkkürlər.",
+    "categories": [],
+    "professions": [
+      4,
+      8,
+      9
+    ],
+    "languages": [
+      1,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 70,
+  "fields": {
+    "created": "2024-11-17T17:59:47.582Z",
+    "updated": "2024-11-17T17:59:47.582Z",
+    "full_name": "Orxan Yusifov",
+    "email": "yusifovorxan208@gmail.com",
+    "phone": "994707115254",
+    "education": "MBA (Biznes və data analitikası)",
+    "experience": "",
+    "price": "",
+    "portfolio": "https://www.linkedin.com/in/orxan-yusifov",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      29
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 71,
+  "fields": {
+    "created": "2024-11-17T18:14:01.109Z",
+    "updated": "2024-11-17T18:14:01.109Z",
+    "full_name": "nezrin elekberzade",
+    "email": "nezrin.elekberzade.01@mail.ru",
+    "phone": "994515445407",
+    "education": "Swiss Montreux Business School-Business Adminstration",
+    "experience": "4il",
+    "price": "5azn",
+    "portfolio": "https://www.behance.net/nezrinelekberzade",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      5
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 72,
+  "fields": {
+    "created": "2024-11-17T18:17:06.108Z",
+    "updated": "2024-11-17T18:17:06.108Z",
+    "full_name": "Vuqar Ceferov",
+    "email": "vuqarceferov30081988@gmail.com",
+    "phone": "994555983492",
+    "education": "Orta",
+    "experience": "Televiziya və saytlar",
+    "price": "50-100",
+    "portfolio": "https://drive.google.com/file/d/1-CFkf7t6fsIWDiOpCChUVv8rWYAZLNeX/view?usp=drivesdk",
+    "file": "",
+    "message": "Uğurlar",
+    "categories": [],
+    "professions": [
+      30
+    ],
+    "languages": [
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 73,
+  "fields": {
+    "created": "2024-11-17T18:44:56.282Z",
+    "updated": "2024-11-17T18:44:56.282Z",
+    "full_name": "Fuad Bakhshiyev",
+    "email": "bakhshiyevfuad@gmail.com",
+    "phone": "994557525566",
+    "education": "Atatürk Universiteti, Grafik sanatlar",
+    "experience": "2",
+    "price": "",
+    "portfolio": "https://www.behance.net/bakhshiyevfuad",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 74,
+  "fields": {
+    "created": "2024-11-17T19:09:39.799Z",
+    "updated": "2024-11-17T19:09:39.799Z",
+    "full_name": "Əliəsgər Həsənov",
+    "email": "eliesger.hesenov@gmail.com",
+    "phone": "994515816557",
+    "education": "Sat Group “ smm təlimi ” , Biraz Media “ samm və molografiya “ Maral Zeynalova ilə “ mobilografiya “ təlimi hazırda isə Babaxan Məlikli ilə “ Digital marketing “ təlimi",
+    "experience": "Harvard Education Center smm-mobilograf",
+    "price": "İşə görə dəyişir",
+    "portfolio": "",
+    "file": "data-user/protfolio/6d3c698c-4e11-4f9b-81f1-8237dc7d8467.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      4,
+      10,
+      23
+    ],
+    "languages": [
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 75,
+  "fields": {
+    "created": "2024-11-17T19:09:40.214Z",
+    "updated": "2024-11-17T19:09:40.214Z",
+    "full_name": "Əliəsgər Həsənov",
+    "email": "eliesger.hesenov@gmail.com",
+    "phone": "994515816557",
+    "education": "Sat Group “ smm təlimi ” , Biraz Media “ samm və molografiya “ Maral Zeynalova ilə “ mobilografiya “ təlimi hazırda isə Babaxan Məlikli ilə “ Digital marketing “ təlimi",
+    "experience": "Harvard Education Center smm-mobilograf",
+    "price": "İşə görə dəyişir",
+    "portfolio": "",
+    "file": "data-user/protfolio/b02178d4-d9d2-4c8d-8ce3-ecc6e9a88264.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      4,
+      10,
+      23
+    ],
+    "languages": [
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 76,
+  "fields": {
+    "created": "2024-11-17T19:09:40.681Z",
+    "updated": "2024-11-17T19:09:40.681Z",
+    "full_name": "Əliəsgər Həsənov",
+    "email": "eliesger.hesenov@gmail.com",
+    "phone": "994515816557",
+    "education": "Sat Group “ smm təlimi ” , Biraz Media “ samm və molografiya “ Maral Zeynalova ilə “ mobilografiya “ təlimi hazırda isə Babaxan Məlikli ilə “ Digital marketing “ təlimi",
+    "experience": "Harvard Education Center smm-mobilograf",
+    "price": "İşə görə dəyişir",
+    "portfolio": "",
+    "file": "data-user/protfolio/1c945a6a-63f2-4954-904b-40e628e7428e.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      4,
+      10,
+      23
+    ],
+    "languages": [
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 77,
+  "fields": {
+    "created": "2024-11-17T19:12:32.877Z",
+    "updated": "2024-11-17T19:12:32.878Z",
+    "full_name": "Bayram Fətullayev",
+    "email": "bayramftullayev@gmail.com",
+    "phone": "994513202318",
+    "education": "UNEC-3cü kurs,Biznesin idarə edilməsi(eng)",
+    "experience": "8 aya yaxın müddətdə onlayn layihələr üzərində işlər və freelancer kimi fəaliyyət",
+    "price": "Ediləcək sahəyə və zaman görə dəyişir",
+    "portfolio": "",
+    "file": "data-user/protfolio/e0862f8d-2b3a-4f07-ad7e-9adf0a87a2d8.pdf",
+    "message": "Uğurlar!",
+    "categories": [],
+    "professions": [
+      3,
+      4,
+      8,
+      11,
+      27
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 78,
+  "fields": {
+    "created": "2024-11-17T19:36:25.981Z",
+    "updated": "2024-11-17T19:36:25.981Z",
+    "full_name": "Xədicə Qurbanova",
+    "email": "xadija.gurbanovaa@gmail.com",
+    "phone": "994553089038",
+    "education": "Baku design academy(UX/Uİ design), Code Academy(Advanced UX/Uİ design), UNEC-İnformasiya təhlükəsizliyi",
+    "experience": "2 il",
+    "price": "700+",
+    "portfolio": "https://www.behance.net/xqurbanova",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 79,
+  "fields": {
+    "created": "2024-11-17T19:43:48.809Z",
+    "updated": "2024-11-17T19:43:48.810Z",
+    "full_name": "Fatimə İsmayılova",
+    "email": "ismayilovaf246@gmail.com",
+    "phone": "994552634625",
+    "education": "Ətraf mühitin qorunması Qərbi Kaspi kolleci",
+    "experience": "Qrafik dizayner olaraq 2 il",
+    "price": "50",
+    "portfolio": "https://www.behance.net/Fatysmailova",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      5
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 80,
+  "fields": {
+    "created": "2024-11-17T19:56:23.559Z",
+    "updated": "2024-11-17T19:56:23.559Z",
+    "full_name": "Firuzə Şəfiyeva",
+    "email": "shafiyeva777@gmail.com",
+    "phone": "994772170037",
+    "education": "BMU Kompüter mühəndisliyi",
+    "experience": "Ux/Ui dizayner",
+    "price": "500",
+    "portfolio": "https://mailchi.mp/19886af0c4fb/firuzeshafiyeva",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      1,
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 81,
+  "fields": {
+    "created": "2024-11-17T20:01:42.217Z",
+    "updated": "2024-11-17T20:01:42.217Z",
+    "full_name": "Ilkin Hidayev",
+    "email": "ilkin.hidayev@gmail.com",
+    "phone": "48573777083",
+    "education": "",
+    "experience": "4 il",
+    "price": "600",
+    "portfolio": "https://www.linkedin.com/in/ilkinhidayev/",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      11
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 82,
+  "fields": {
+    "created": "2024-11-17T20:24:40.727Z",
+    "updated": "2024-11-17T20:24:40.727Z",
+    "full_name": "Şöhrət Ağazadə",
+    "email": "shohretaga@gmail.com",
+    "phone": "994507359344",
+    "education": "Qərbi Kaspi Universiteti - Informasiya Təhlükəsizliyi",
+    "experience": "2 il",
+    "price": "500 AZN",
+    "portfolio": "",
+    "file": "data-user/protfolio/81e7dfb9-f33f-4648-bc85-d065a326bc27.pdf",
+    "message": "\"İş başına qiymət\" hissəsi tam aydın olmadı. Proyekt ağırlığına görə qiymət dəyişə bilər. Ortalama qiymət yazdım.",
+    "categories": [],
+    "professions": [
+      2
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 83,
+  "fields": {
+    "created": "2024-11-17T21:18:05.528Z",
+    "updated": "2024-11-17T21:18:05.528Z",
+    "full_name": "Nərmin Əsgərova",
+    "email": "narminn.askerovaa@gmail.com",
+    "phone": "994775520506",
+    "education": "Milli Aviasiya Akademiyası",
+    "experience": "Planly and Fs code,  internship, link building specialist",
+    "price": "50-100",
+    "portfolio": "https://planly.com/throwbacks-latergrams-scheduling-tips-guide/",
+    "file": "",
+    "message": "Azərbaycanın Qlobal start-up’larından biri olan Planlyda intern olaraq 2 ayı tamamlamışam. 2 ay ərzində bloglar yazmış, SEO üçün müxtəlif tipli tasklar bitirmiş və product hunt kimi böyük bir platformaya öz productumuzu sərgiləmək üçün hazırlıqlar etmişik. Həmçinin link building üçün PR kimi fəaliyyət göstəmişəm. Linklərin əldə olunması üçün e mail’ lər yazmış və reach out etmişəm. Yeniliyə, öyrənməyə, inkişafa və hər daim yeni idealara açıq, həvəsli biriyəm.",
+    "categories": [],
+    "professions": [
+      3,
+      8,
+      9,
+      26,
+      27
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 84,
+  "fields": {
+    "created": "2024-11-17T21:21:58.082Z",
+    "updated": "2024-11-17T21:21:58.082Z",
+    "full_name": "Kamil Muradlı",
+    "email": "muradlikamil32@gmail.com",
+    "phone": "994555041041",
+    "education": "Biznesin İdarə edilməsi BANM",
+    "experience": "Kapital Bankda Data Science üzrə təcrübəçi",
+    "price": "100-500",
+    "portfolio": "https://github.com/KamilMuradli/Portfolio",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      31,
+      32
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 85,
+  "fields": {
+    "created": "2024-11-17T21:24:42.442Z",
+    "updated": "2024-11-17T21:24:42.442Z",
+    "full_name": "Şamxal Bayramov",
+    "email": "samxalbyrmv@gmail.com",
+    "phone": "994505871806",
+    "education": "Qrafik və Veb Dizayn / CODE Academy",
+    "experience": "1 il",
+    "price": "Hansı iş?",
+    "portfolio": "https://www.behance.net/shamkhal?fbclid=PAY2xjawGnMxtleHRuA2FlbQIxMQABpr5X8Y9uvVleyl3t4If4KEwbbtmNt2oEX6K0ri1flaR2rE8XztfAA3Z4Pg_aem_GPNQLSm44bJszJs9q5joZQ",
+    "file": "data-user/protfolio/4bd239bf-396b-49b4-81ac-390e94e96b10.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      5
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 86,
+  "fields": {
+    "created": "2024-11-17T21:27:42.255Z",
+    "updated": "2024-11-17T21:27:42.255Z",
+    "full_name": "Ülvi Hüseynli",
+    "email": "ulvihussein@gmail.com",
+    "phone": "994706771907",
+    "education": "Baku Dizayn Academy, Techspace Azerbaijan, ADNSU",
+    "experience": "2+ il",
+    "price": "dəyişir",
+    "portfolio": "https://www.behance.net/ulvihussein",
+    "file": "",
+    "message": "portifolio şərtidir(uzun müddətdi işlər atılmır)",
+    "categories": [],
+    "professions": [
+      5,
+      6,
+      7
+    ],
+    "languages": [
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 87,
+  "fields": {
+    "created": "2024-11-17T21:28:47.657Z",
+    "updated": "2024-11-17T21:28:47.657Z",
+    "full_name": "Fərid Təhməzov",
+    "email": "tahmazovfarid7@gmail.com",
+    "phone": "994556462003",
+    "education": "Azərbaycan Üniversite - Komputer Mühəndisliyi",
+    "experience": "5 il",
+    "price": "İşdən aslıdır",
+    "portfolio": "https://github.com/faridtahmazov",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      2
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 88,
+  "fields": {
+    "created": "2024-11-17T21:38:16.137Z",
+    "updated": "2024-11-17T21:38:16.137Z",
+    "full_name": "Rəvan Şahbazlı",
+    "email": "sahbazovrevan03@gmail.com",
+    "phone": "994559159590",
+    "education": "Bakalavr - ADNSU (İnformasiya Texnologiyaları) Magistr - AZTU(Kibertəhlükəsizlik)",
+    "experience": "Buta Group Frontend İntern",
+    "price": "0",
+    "portfolio": "",
+    "file": "data-user/protfolio/6ad972b2-4bcc-445b-b1c3-42cbb42632e0.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      1,
+      2
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 89,
+  "fields": {
+    "created": "2024-11-18T05:32:34.554Z",
+    "updated": "2024-11-18T05:32:34.554Z",
+    "full_name": "Natəvan Qurbanova",
+    "email": "natevan777@gmail.com",
+    "phone": "994702203540",
+    "education": "UNEC - Ekologiya.  Sejong University - Korean language.  BDA - Qrafik dizayn",
+    "experience": "2022-2023-cü illər ofisdaxili. 2024-cü ildən frilans olaraq fəaliyyət göstərirəm.",
+    "price": "Post başına qiymət 10-15 azn. Logo - 15-20 azn.  Branding 50-100 azn",
+    "portfolio": "https://www.behance.net/natavangurbanova",
+    "file": "",
+    "message": "Azərbaycanda belə bir platfotmanın yaradılması çox müsbət bir haldır frilans olaraq çalışanlar üçün. Mən daha çox frilans yönümlü çalışdığım üçün bu fürsətdən yararlanmaq çox yaxşıdır.",
+    "categories": [],
+    "professions": [
+      5
+    ],
+    "languages": [
+      1,
+      2,
+      11
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 90,
+  "fields": {
+    "created": "2024-11-18T05:33:43.851Z",
+    "updated": "2024-11-18T05:33:43.851Z",
+    "full_name": "Ümid Hüseynov",
+    "email": "umiddhuseynov@gmail.com",
+    "phone": "994556559262",
+    "education": "ADNSU - Beynəlxalq marketinq menecmenti(bakalavr) I Unec-Reklam işi(magistr) I DİV academy - Rəqəmsal marketing(technest)",
+    "experience": "THE Entertainer - Data Analyst (1.5yrs) TAC Mebel I Tac mebel - SMM(3 yrs freelance) I Zeytun Pharmaceuticals (3m intern)",
+    "price": "20-200",
+    "portfolio": "https://www.instagram.com/tacmebel/",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      10,
+      11
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 91,
+  "fields": {
+    "created": "2024-11-18T06:20:57.823Z",
+    "updated": "2024-11-18T06:20:57.823Z",
+    "full_name": "Günay Zəkəriyyəyeva",
+    "email": "zekeriyyeyevagunay@gmail.com",
+    "phone": "994517976293",
+    "education": "Aydan Xəlilzadə'nin SMM kursu, Cəlal Kəngərli Mobiloqrafiya təlimi.",
+    "experience": "6 ay",
+    "price": "500 Azn",
+    "portfolio": "",
+    "file": "data-user/protfolio/3836048f-134a-43db-a570-2c84d9a7b8df.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      4,
+      23
+    ],
+    "languages": [
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 92,
+  "fields": {
+    "created": "2024-11-18T06:20:59.348Z",
+    "updated": "2024-11-18T06:20:59.348Z",
+    "full_name": "Günay Zəkəriyyəyeva",
+    "email": "zekeriyyeyevagunay@gmail.com",
+    "phone": "994517976293",
+    "education": "Aydan Xəlilzadə'nin SMM kursu, Cəlal Kəngərli Mobiloqrafiya təlimi.",
+    "experience": "6 ay",
+    "price": "500 Azn",
+    "portfolio": "",
+    "file": "data-user/protfolio/10ba0f49-c4f9-4e15-acd3-002f1f599961.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      4,
+      23
+    ],
+    "languages": [
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 93,
+  "fields": {
+    "created": "2024-11-18T06:21:00.707Z",
+    "updated": "2024-11-18T06:21:00.707Z",
+    "full_name": "Günay Zəkəriyyəyeva",
+    "email": "zekeriyyeyevagunay@gmail.com",
+    "phone": "994517976293",
+    "education": "Aydan Xəlilzadə'nin SMM kursu, Cəlal Kəngərli Mobiloqrafiya təlimi.",
+    "experience": "6 ay",
+    "price": "500 Azn",
+    "portfolio": "",
+    "file": "data-user/protfolio/2e81c77f-e066-42c9-ac28-fff97522bc97.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      4,
+      23
+    ],
+    "languages": [
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 94,
+  "fields": {
+    "created": "2024-11-18T06:57:01.353Z",
+    "updated": "2024-12-23T12:39:10.695Z",
+    "full_name": "Gülnar Əsgərova",
+    "email": "socialgulnar@gmail.com",
+    "phone": "994775953521",
+    "education": "Azərbaycan Texniki Universiteti",
+    "experience": "5 ildən çox",
+    "price": "Aylıq 500-azndən başlayan qiymət",
+    "portfolio": "https://www.behance.net/glnarsgrova1",
+    "file": "data-user/protfolio/edaabc15-31ca-4af6-be17-d573f5e8f1c1.pdf",
+    "message": "SMM xidmətləri üçün müraciət edin",
+    "categories": [
+      5
+    ],
+    "professions": [
+      4
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 95,
+  "fields": {
+    "created": "2024-11-18T07:00:49.543Z",
+    "updated": "2024-12-23T10:24:49.887Z",
+    "full_name": "Kərim Kərimov",
+    "email": "kerimkerimli572@gmail.com",
+    "phone": "994555061900",
+    "education": "Baku State Tourism and Social Service Collage",
+    "experience": "VR Media Marketing şikrəti (Videograf, Video Editor), Azərbaycan Tələbə Gənclər Təşkilatı İttifaqı (Videoqraf, Creative Manager)",
+    "price": "70",
+    "portfolio": "https://www.instagram.com/karimkarimovfilms/",
+    "file": "",
+    "message": "",
+    "categories": [
+      2
+    ],
+    "professions": [
+      12,
+      15,
+      23
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 96,
+  "fields": {
+    "created": "2024-11-18T07:12:45.801Z",
+    "updated": "2024-11-18T07:12:45.801Z",
+    "full_name": "Rena Verdiyeva",
+    "email": "verdiyevarana@gmail.com",
+    "phone": "994702565000",
+    "education": "İnformasiya Təhlükəsizliyi",
+    "experience": "1 il",
+    "price": "200",
+    "portfolio": "https://github.com/Rena3001",
+    "file": "data-user/protfolio/08d0fce9-7ab0-4c19-a86a-fefcc7a689ec.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      2,
+      8,
+      15
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 97,
+  "fields": {
+    "created": "2024-11-18T07:51:36.112Z",
+    "updated": "2024-11-18T07:51:36.112Z",
+    "full_name": "Rzazadə Şəms",
+    "email": "rzazade.sems@gmail.com",
+    "phone": "994558699060",
+    "education": "UNEC-IT (Bakalavr) ; Matrix Academy-Ux/Ui Dizayn (kurs)",
+    "experience": "UX/UI Designer at Birsayt.az  2024  -  present; UX/UI Design Mentor at Matrix Academy  04.2024  -  present; UX/UI Designer at Simic App  11.2023  -  present; SMM and Designer at Safe Season MMC  06.2024  -  09.2024; UX/UI Designer at MinA (Internship)  01.2024  -  02.2024",
+    "price": "Layihədən layihəyə dəyişir (minimum 100)",
+    "portfolio": "https://www.behance.net/semsrzazade",
+    "file": "data-user/protfolio/754ab98a-1255-415a-bc78-0d429201e540.pdf",
+    "message": "Mən Şəms Rzazadə, 22 yaşlı UX/UI dizayneri, UNEC-də İnformasiya Texnologiyaları ixtisası üzrə təhsil almış və oranı fərqlənmə diplomu ilə bitirmişəm. Dizayndakı səyahətim məni müxtəlif rollardan keçirdi - Matrix Akademiyasında mentorluqdan tutmuş dizayn sahəsində praktik təcrübəyə qədər. Hazırda dizayner kimi çalışıram, diqqətimi istifadəçi mərkəzli, biznes məqsədlərinə uyğun gələn vizual cəlbedici dizaynlar yaratmağa yönəldirəm. Mən sizin ideyalarınızı həyata keçirməyə hazıram. Layihənizi rəqəmsal mənzərədə fərqləndirmək üçün əməkdaşlıq edək! Haqqımda daha ətraflı məlumat üçün linkedin hesabıma və https://shamsrz.framer.website/ portfolio saytıma nəzər yetirə bilərsiniz.",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 98,
+  "fields": {
+    "created": "2024-11-18T08:22:50.303Z",
+    "updated": "2024-11-18T08:22:50.303Z",
+    "full_name": "Elnur İbadov",
+    "email": "elnuribadov2003@gmail.com",
+    "phone": "994552254562",
+    "education": "Azərbaycan Texniki Universitedi-İnformasiya teznologiyaları",
+    "experience": "3il",
+    "price": "",
+    "portfolio": "https://www.behance.net/elnurbadov/info",
+    "file": "data-user/protfolio/145e7ba0-e076-4377-a89b-63910e94c145.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      5,
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 99,
+  "fields": {
+    "created": "2024-11-18T08:25:42.850Z",
+    "updated": "2024-12-23T12:42:46.100Z",
+    "full_name": "Ümid Əlizadə",
+    "email": "alizadeumid3@gmail.com",
+    "phone": "994772500714",
+    "education": "Digital Marketing Instutite - Digital Marketing Professional | PhD - Health and Social Sciences, University of Cyprus",
+    "experience": "Digital Marketing Specialist",
+    "price": "300azn",
+    "portfolio": "https://www.canva.com/design/DAGLRwVadU8/VplP0QGICuDtLwdOuL0HGw/edit?utm_content=DAGLRwVadU8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton",
+    "file": "",
+    "message": "",
+    "categories": [
+      6
+    ],
+    "professions": [
+      3,
+      4,
+      8,
+      9,
+      10,
+      11,
+      27
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 100,
+  "fields": {
+    "created": "2024-11-18T08:28:21.982Z",
+    "updated": "2024-11-18T08:28:21.982Z",
+    "full_name": "Lamia Jabbarli",
+    "email": "jabbarlilamia@gmail.com",
+    "phone": "905458117679",
+    "education": "Baku Engineering University",
+    "experience": "1 year",
+    "price": "",
+    "portfolio": "https://www.behance.net/lamiaibrahimova",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 101,
+  "fields": {
+    "created": "2024-11-18T09:02:02.114Z",
+    "updated": "2024-11-18T09:02:02.115Z",
+    "full_name": "Rehimexanim Babayeva",
+    "email": "rehimee1812@gmail.com",
+    "phone": "994513850356",
+    "education": "Baki avrasiya universiteti",
+    "experience": "4 ay Matrix academy",
+    "price": "goreceyim ise gore deyisecek",
+    "portfolio": "https://www.behance.net/rehimebabayeva1",
+    "file": "",
+    "message": "Ümid edirəm ki geri dönüş edərsiniz təşəkkürlər",
+    "categories": [],
+    "professions": [
+      5
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 102,
+  "fields": {
+    "created": "2024-11-18T09:12:47.950Z",
+    "updated": "2024-11-18T09:12:47.950Z",
+    "full_name": "Fidan Həsənli",
+    "email": "fidanhasanlyy@gmail.com",
+    "phone": "994556210376",
+    "education": "Turing Academy",
+    "experience": "",
+    "price": "",
+    "portfolio": "https://www.figma.com/design/jDS9zYjbxAyAxB4dgHjFaF/my-work?node-id=0-1&t=V6xdYSeun3Y6PeQm-1",
+    "file": "",
+    "message": "Salam bu sahəyə yeni başlamışam və təcrübəçi kimi fəaliyyət göstərə bilərəm. Məqsədim təcrübə yığmaq olduğuna görə əmək haqqı olmadan da çalışa bilərəm. Sahəyə yeni başlamış olsam da verilən tapşırıqlar üzrə araşdırmalar edib onları yerinə yetirməyə oldukça səy göstərirəm.",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 103,
+  "fields": {
+    "created": "2024-11-18T10:59:41.801Z",
+    "updated": "2024-12-23T12:45:31.467Z",
+    "full_name": "Qumru Sadıqlı",
+    "email": "qumrusadiqli@gmail.com",
+    "phone": "994503121467",
+    "education": "Biznesin təşkili və idarə edilməsi, Azərbaycan Dövlət İqtisad Universiteti (Magistr)",
+    "experience": "Rəqəmsal marketinq mütəxəssisi ~ ESSA (Avqust 2024 - Oktyabr 2024)",
+    "price": "Fərdi",
+    "portfolio": "https://www.behance.net/gumrusadigli",
+    "file": "",
+    "message": "",
+    "categories": [
+      7
+    ],
+    "professions": [
+      3,
+      4,
+      8,
+      9,
+      10,
+      11,
+      20,
+      26,
+      27
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 104,
+  "fields": {
+    "created": "2024-11-18T11:39:25.841Z",
+    "updated": "2024-11-18T11:39:25.841Z",
+    "full_name": "Lale nurusova",
+    "email": "nurusovalala@gmail.com",
+    "phone": "994515946923",
+    "education": "",
+    "experience": "1 il",
+    "price": "20 azn",
+    "portfolio": "https://www.behance.net/3fba6db1",
+    "file": "",
+    "message": "I am a junior designer and I can create beautiful graphic designs for you. I take my job seriously and follow every job to the end. I am happy to help you with your design ideas.",
+    "categories": [],
+    "professions": [
+      5,
+      18
+    ],
+    "languages": []
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 105,
+  "fields": {
+    "created": "2024-11-18T11:42:31.190Z",
+    "updated": "2024-11-18T11:42:31.190Z",
+    "full_name": "Ayxan Mustafayev",
+    "email": "ayxan.mustafayev20@gmail.com",
+    "phone": "994515333424",
+    "education": "PHD in Aİ",
+    "experience": "3 il",
+    "price": "razılaşma əsasında",
+    "portfolio": "https://www.linkedin.com/in/ayxan-mustafayev/",
+    "file": "data-user/protfolio/2b118263-711d-4d8f-bb96-5587ee280723.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      21
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 106,
+  "fields": {
+    "created": "2024-11-18T12:05:28.264Z",
+    "updated": "2024-11-18T12:05:28.264Z",
+    "full_name": "Kənan Həsənov",
+    "email": "kenanyusif9422@gmail.com",
+    "phone": "994507253484",
+    "education": "MBA/Biznesin təşkili və idarə edilməsi, Qərbi Kaspi Universiteti",
+    "experience": "3 il",
+    "price": "Min. 20 azn, max. 50 azn (Sektora görə dəyişir)",
+    "portfolio": "",
+    "file": "data-user/protfolio/3142c9df-b648-4240-aa58-b5edb0d772e9.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      8,
+      9
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 107,
+  "fields": {
+    "created": "2024-11-18T12:05:32.071Z",
+    "updated": "2024-11-18T12:05:32.071Z",
+    "full_name": "Kənan Həsənov",
+    "email": "kenanyusif9422@gmail.com",
+    "phone": "994507253484",
+    "education": "MBA/Biznesin təşkili və idarə edilməsi, Qərbi Kaspi Universiteti",
+    "experience": "3 il",
+    "price": "Min. 20 azn, max. 50 azn (Sektora görə dəyişir)",
+    "portfolio": "",
+    "file": "data-user/protfolio/8ad3938e-468d-43f4-a858-60a0c9f46cc9.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      8,
+      9
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 108,
+  "fields": {
+    "created": "2024-11-18T12:30:39.751Z",
+    "updated": "2024-11-18T12:30:39.751Z",
+    "full_name": "Khalil Aliyev",
+    "email": "khalil.aliyev09@gmail.com",
+    "phone": "994104165262",
+    "education": "CodeAcademy",
+    "experience": "0-1",
+    "price": "",
+    "portfolio": "https://www.behance.net/khalil_aliyev",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 109,
+  "fields": {
+    "created": "2024-11-18T12:33:16.511Z",
+    "updated": "2024-11-18T12:33:16.511Z",
+    "full_name": "Ayişə Poladzadə",
+    "email": "ayishapoladzade@gmail.com",
+    "phone": "994516235055",
+    "education": "Azərbaycan Dövlət Pedaqoji Universiteti, SABAH qrupları, Riyaziyyat və informatika müəllimliyi",
+    "experience": "Baku Design Center tədris mərkəzində 1 ilə yaxın UX/UI dizayn mentoru olaraq fəaliyyət göstərmişəm. Həmin müddət ərzində tədris mərkəzi daxilində yaratdığımız kiçik komandamız ilə 2 real layihə işlədik. Bunlardan biri bakusc.group üçün, digəri isə Latviyalı müstəri üçün logistika saytı idi. Bu ilin aprel ayından Access Academy tədris mərkəzində UX/UI dizayn instruktor olaraq fəaliyyət göstərirəm. Oktyabr ayından etibarən Bakı şəhər,44 saylı tam orta məktəb Peşə Təmayüllü Siniflərdə Qrafik dizayn üzrə ixtisas müəllimi kimi çalışıram, bundan başqa hal hazırda Hilay Company daxilində mentorum ilə birlikdə nazirlik saytı üzərində freelans olaraq çalışıram.",
+    "price": "800-1000 azn",
+    "portfolio": "https://www.behance.net/ayisepoladzade",
+    "file": "",
+    "message": "TaskFries komandasına mən sayt ilk hazırlanan vaxtı könüllü olaraq qoşulmuşdum, çox təssüf ki, həmin vaxtı saytın üzərində çalışmaq alınmamışdı bəzi səbəblərdən və ayrılmalı olmuşdum. Bu layihənin ərsəyə gəldiyini görüb çox sevindim və platformanın bir üzvü olmaq çox istəyirəm.",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      5
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 110,
+  "fields": {
+    "created": "2024-11-18T12:42:10.713Z",
+    "updated": "2024-11-18T12:42:10.713Z",
+    "full_name": "Emil Dost",
+    "email": "emildostt@gmail.com",
+    "phone": "994702270557",
+    "education": "UX/UI - Turing Academy, IT - Qərbi Kaspi Universiteti",
+    "experience": "Mentor, Designer - Turing Academy",
+    "price": "işə görə dəyişir",
+    "portfolio": "https://be.net/emildost",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      5,
+      18,
+      21
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 111,
+  "fields": {
+    "created": "2024-11-18T12:46:20.199Z",
+    "updated": "2024-11-18T12:46:20.199Z",
+    "full_name": "Orxan Mirili",
+    "email": "orxanmirili@gmail.com",
+    "phone": "994708881248",
+    "education": "",
+    "experience": "",
+    "price": "",
+    "portfolio": "https://www.linkedin.com/in/mirili-orxan/",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      36
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 112,
+  "fields": {
+    "created": "2024-11-18T14:32:23.955Z",
+    "updated": "2024-11-18T14:32:23.956Z",
+    "full_name": "Zaur Sarkarov",
+    "email": "zaurfsa@code.edu.az",
+    "phone": "994503715860",
+    "education": "Code Academy",
+    "experience": "Yoxdur",
+    "price": "Dəyişkən",
+    "portfolio": "https://www.behance.net/zaursarkarov",
+    "file": "",
+    "message": "Ümid edirəm ki freelancer olaraq pul qazana biləcəm.",
+    "categories": [],
+    "professions": [
+      5
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 113,
+  "fields": {
+    "created": "2024-11-18T19:03:51.958Z",
+    "updated": "2024-11-18T19:03:51.958Z",
+    "full_name": "Asya Jafarli",
+    "email": "asyagafarli35@gmail.com",
+    "phone": "994514879887",
+    "education": "Baku State University",
+    "experience": "3il",
+    "price": "300azn",
+    "portfolio": "https://www.behance.net/asyajafarli1",
+    "file": "data-user/protfolio/c51288d9-969a-4d4a-81f5-d1779bb3c221.pdf",
+    "message": "UX/UI dizayner sahəsində 3il təcrübəm var. Bir sıra lahiyələrdə freelance olaraq işləmişəm.",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 114,
+  "fields": {
+    "created": "2024-11-18T19:04:03.682Z",
+    "updated": "2024-11-18T19:04:03.682Z",
+    "full_name": "Asya Jafarli",
+    "email": "asyagafarli35@gmail.com",
+    "phone": "994514879887",
+    "education": "Baku State University",
+    "experience": "3il",
+    "price": "300azn",
+    "portfolio": "https://www.behance.net/asyajafarli1",
+    "file": "data-user/protfolio/8435a23c-ae82-4822-9330-df3328f9a8a7.pdf",
+    "message": "UX/UI dizayner sahəsində 3il təcrübəm var. Bir sıra lahiyələrdə freelance olaraq işləmişəm.",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 115,
+  "fields": {
+    "created": "2024-11-18T19:24:36.191Z",
+    "updated": "2024-11-18T19:24:36.191Z",
+    "full_name": "Khadija Yusifova",
+    "email": "yxedice1@gmail.com",
+    "phone": "994707492432",
+    "education": "İnformasiya Texnologiyaları, Azərbaycan Texniki Universiteti",
+    "experience": "2021-inci ildən bəri (3 ildir) HTML, CSS, Bootstrap, JQuery, JavaScript, Php, MySql, CodeIgniter, Laravel kimi texnologiyalardan istifadə edərək veb saytlar və veb proqramlar hazırlayıram",
+    "price": "500",
+    "portfolio": "https://github.com/XediceYusifova",
+    "file": "data-user/protfolio/27b1283b-465a-463b-976d-ac7dd853acd0.pdf",
+    "message": "3 ildir ki, veb saytlar veb proqramlar hazırlayıram.\nHTML, CSS, Bootstrap, JQuery, JavaScript, Php, MySql, CodeIgniter, Laravel kimi texnologiyalardan istifadə edirəm",
+    "categories": [],
+    "professions": [
+      2
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 116,
+  "fields": {
+    "created": "2024-11-19T08:07:12.381Z",
+    "updated": "2024-11-19T08:07:12.381Z",
+    "full_name": "Elgün Ağayev",
+    "email": "elgunagayev094@gmail.com",
+    "phone": "994519669410",
+    "education": "Magistr",
+    "experience": "",
+    "price": "",
+    "portfolio": "https://www.behance.net/elgunagayev",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      9
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 117,
+  "fields": {
+    "created": "2024-11-19T08:35:11.201Z",
+    "updated": "2024-12-23T12:48:36.773Z",
+    "full_name": "Yaqut Rəhimova",
+    "email": "yagutrahimova55@gmail.com",
+    "phone": "994519234000",
+    "education": "Kipr Doğu Akdeniz Universiteti MBA",
+    "experience": "7il",
+    "price": "Qiymət görüləcək işin  həcminə görə dəyişir. Min 200 AZN",
+    "portfolio": null,
+    "file": "data-user/protfolio/6cbd0a2e-eea5-44ce-aca3-adbcdd41273e.pdf",
+    "message": "",
+    "categories": [
+      5
+    ],
+    "professions": [
+      3,
+      4,
+      11,
+      20,
+      21
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 118,
+  "fields": {
+    "created": "2024-11-19T10:06:07.492Z",
+    "updated": "2024-11-19T10:06:07.492Z",
+    "full_name": "Nuray Əhmədzadə",
+    "email": "nurayaxmed24@gmail.com",
+    "phone": "994557756390",
+    "education": "ADNSU, Kompüter mühəndisliyi",
+    "experience": "1ildən çoxdur xarici bazarda freelance komandalarla işləyirəm.",
+    "price": "",
+    "portfolio": "https://www.behance.net/nurayaxmed",
+    "file": "data-user/protfolio/98bff890-e4c1-4c5b-bfd9-458e67a2a838.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18,
+      35
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 119,
+  "fields": {
+    "created": "2024-11-19T11:12:20.822Z",
+    "updated": "2024-11-19T11:12:20.822Z",
+    "full_name": "Sadiqov Kamil",
+    "email": "sadigovkamil2@gmail.com",
+    "phone": "994503252602",
+    "education": "SDU",
+    "experience": "",
+    "price": "",
+    "portfolio": "",
+    "file": "data-user/protfolio/013f66fb-a220-4f51-8934-f4be0fee4736.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      1
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 120,
+  "fields": {
+    "created": "2024-11-19T11:56:50.493Z",
+    "updated": "2024-11-19T11:56:50.493Z",
+    "full_name": "Amin Ağayev",
+    "email": "developedbyamin@gmail.com",
+    "phone": "994519994189",
+    "education": "Azerbaijan University Informasiya təhlükəsizliyi",
+    "experience": "1 il yarım",
+    "price": "Işə görə dəyişir",
+    "portfolio": "",
+    "file": "data-user/protfolio/9ce52be1-d044-40d4-afec-72b65715fea5.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      17
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 121,
+  "fields": {
+    "created": "2024-11-19T17:14:05.121Z",
+    "updated": "2024-11-19T17:14:05.122Z",
+    "full_name": "Şəfa Şükürova",
+    "email": "shukurova.shefa2002@gmail.com",
+    "phone": "994773183052",
+    "education": "Azərbaycan Dövlət Pedaqoji Universiteti Mexanika - Riyaziyyat",
+    "experience": "Codexpert Agency",
+    "price": "",
+    "portfolio": "https://linktr.ee/shafa.shukurova",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 122,
+  "fields": {
+    "created": "2024-11-19T17:47:27.326Z",
+    "updated": "2024-11-19T17:47:27.326Z",
+    "full_name": "Telman Əliyev",
+    "email": "dxeiz@proton.me",
+    "phone": "994773238458",
+    "education": "SDU, İnformasiya Texnologiyaları",
+    "experience": "8 il",
+    "price": "1000",
+    "portfolio": "https://www.behance.net/dxeiz",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      1,
+      18,
+      36
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 123,
+  "fields": {
+    "created": "2024-11-19T18:38:14.425Z",
+    "updated": "2024-11-19T18:38:14.431Z",
+    "full_name": "Ziyarət Səfərova",
+    "email": "ziyaretseferova@gmail.com",
+    "phone": "994777677786",
+    "education": "Tech Academy",
+    "experience": "Freelance, 1 illik",
+    "price": "300 AZN",
+    "portfolio": "",
+    "file": "data-user/protfolio/d485b218-c8c6-455b-9932-6a1ded7b4108.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      1
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 124,
+  "fields": {
+    "created": "2024-11-19T20:13:43.373Z",
+    "updated": "2024-12-23T10:24:30.553Z",
+    "full_name": "Xan Cəlilov",
+    "email": "qayibxanc@gmail.com",
+    "phone": "994775993838",
+    "education": "Mədəniyyət və sənətkarlıq üzrə Bakı Dövlət peşə təhsil mərkəzi",
+    "experience": "6+",
+    "price": "100",
+    "portfolio": "https://qayibxance01d.myportfolio.com/",
+    "file": "",
+    "message": "",
+    "categories": [
+      2
+    ],
+    "professions": [
+      12,
+      15
+    ],
+    "languages": [
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 125,
+  "fields": {
+    "created": "2024-11-20T10:55:03.665Z",
+    "updated": "2024-11-20T10:55:03.666Z",
+    "full_name": "Əfsanə Babayeva",
+    "email": "afsanababazada@gmail.com",
+    "phone": "994775782462",
+    "education": "Odlar Yurdu Universiteti, Filologiya",
+    "experience": "5 il",
+    "price": "",
+    "portfolio": "",
+    "file": "data-user/protfolio/730c0c61-75e7-45df-a2db-9c8593ad6aae.vnd.openxmlformats-off_NGcrv8N.presentation",
+    "message": "İş başına qiymət işin həcminə, formasına görə dəyişir. Bu baxımdan xüsusi qiymət qeyd etmədim.",
+    "categories": [],
+    "professions": [
+      8,
+      9,
+      25
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 126,
+  "fields": {
+    "created": "2024-11-20T16:19:17.788Z",
+    "updated": "2024-11-20T16:19:17.788Z",
+    "full_name": "Anar Orucov",
+    "email": "anarorucov2106@gmail.com",
+    "phone": "994702897163",
+    "education": "aksaray",
+    "experience": "10",
+    "price": "danışarıq",
+    "portfolio": "https://www.facebook.com/anar.oruc.o?mibextid=ZbWKwL",
+    "file": "",
+    "message": "smsadam",
+    "categories": [],
+    "professions": [],
+    "languages": [
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 127,
+  "fields": {
+    "created": "2024-11-20T19:38:57.855Z",
+    "updated": "2024-11-20T19:38:57.855Z",
+    "full_name": "Qədimli Şəbnəm",
+    "email": "shabnamasger@gmail.com",
+    "phone": "994507788349",
+    "education": "Tətbiqi riyaziyyat və kibernetika, Bakı Dövlət Universiteti. / ux/ui dizayner - Bakı dizayn akademiyası",
+    "experience": "Ux-ui üzrə freelance layihələr. (Gənclər və İdman nazirliyi layihələri)",
+    "price": "İşdən aslıdır.",
+    "portfolio": "https://www.behance.net/shabnamasgarova?fbclid=PAZXh0bgNhZW0CMTEAAaY1Vy8zdJ7wgV3klaYZm1kpWafmM8DIbdTuo2nIkF39uwvv7vFGBYlXgFk_aem_SaNJVShw29XkBddHJsykCg",
+    "file": "",
+    "message": "İşlərimin çox hissəsi portfolioda yoxdur. Ehtiyac olsa göstərə bilərəm.",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 128,
+  "fields": {
+    "created": "2024-11-21T11:24:22.790Z",
+    "updated": "2024-11-21T11:24:22.791Z",
+    "full_name": "Farid Habibli",
+    "email": "hebibliferid20@gmail.com",
+    "phone": "994703335610",
+    "education": "Kompüter Elmləri - Bakı Dövlət Universiteti",
+    "experience": "2021 July - 2022 Jan EIlink - Digital Marketing Purchase project as WebDeveloper At DRL and EILINK, I engineered a Django API and developed a dynamic, Ajax-powered DataTable for interactive data management, ensuring responsive design for optimal user experience. My work also included advanced data analysis using Pandas with CSV and Excel integration, and custom filters to enhance system usability, all of which significantly contributed to the Digital Marketing Purchase project and broadened my full-stack development expertise. Digital Researche Lab - Core DB project as Research Asistant 2021 Jan  -  2022 Jan I enhanced web interfaces by designing dynamic HTML tables with multiple adaptive filters and developing responsive frontends using HTML5, CSS3, and jQuery. Leveraging MSSQL for big data management and implementing real-time updates via Ajax APIs, I fortified security with OAuth2 and Azure Active Directory, while automating deployment processes through Azure Portal services. Transite EGT - Fullstack Developer 2022 June  -  2022 Sept I developed a fully responsive data management system using Bootstrap DataTables and Postgres within a Django framework, enhancing user interfaces with HTML5, CSS3, and jQuery. This project featured real-time Ajax updates, OAuth2 security integration, and streamlined deployment through Azure Portal, demonstrating a robust and educational solo development experience. Modern It Academy - Python teacher(part-time) 2023 Sep - Apr 2024 I worked as a part-time teacher for 8 months, using my communication skills. Telecom Invest  - Backend&DevNetOps 2023 Aug - Now.. This position was a great opportunity to show all the skills I have gathered. Using my skills in Network, Python+ Django-DRF+React, Linux and Python+ Django-DRF+React, we are developing many tools for network automation that are necessary for the company. Additional technologies I use in the main project: Celery, Selenium, beautifulsoup, Netmiko Lib, Telegram API, Email services, Celery for monitoring.",
+    "price": "100$",
+    "portfolio": "https://www.linkedin.com/in/farid612/",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      1,
+      2,
+      21
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 129,
+  "fields": {
+    "created": "2024-11-21T13:56:44.335Z",
+    "updated": "2024-11-21T13:56:44.335Z",
+    "full_name": "Vasif Rüstəmov",
+    "email": "vasifrustemoff@gmail.com",
+    "phone": "994507546643",
+    "education": "Azərbaycan dövlət neft və sənaye universiteti",
+    "experience": "Komanda şəkilində 7 illik freelance",
+    "price": "",
+    "portfolio": "https://www.thegasimov.com/",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      1,
+      2
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 130,
+  "fields": {
+    "created": "2024-11-22T01:55:33.918Z",
+    "updated": "2024-11-22T01:55:33.919Z",
+    "full_name": "Vusal Dadashov",
+    "email": "vusald79@gmail.com",
+    "phone": "994557002423",
+    "education": "Computer Science",
+    "experience": "2",
+    "price": "",
+    "portfolio": "",
+    "file": "data-user/protfolio/89517a0a-1231-4951-ac6f-226e1989162d.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      1,
+      2
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 131,
+  "fields": {
+    "created": "2024-11-22T04:35:55.903Z",
+    "updated": "2024-11-22T04:35:55.903Z",
+    "full_name": "Nəzrin Dadaşova",
+    "email": "nazrinddshva20@gmail.com",
+    "phone": "994509697708",
+    "education": "Bakı Slavyan Unuversiteti Alman dili və ədəbiyyatı müəllimliyi",
+    "experience": "5 il",
+    "price": "700-800",
+    "portfolio": "https://www.linkedin.com/in/nazrindadashova/",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      4,
+      8,
+      23
+    ],
+    "languages": [
+      5
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 132,
+  "fields": {
+    "created": "2024-11-22T06:03:50.749Z",
+    "updated": "2024-11-22T06:03:50.750Z",
+    "full_name": "İlkin Bağırlı",
+    "email": "bagirli.ilkin@gmail.com",
+    "phone": "994552279768",
+    "education": "İzmir Dokuz Eylül Universiteti - Beynəlxalq Menecment",
+    "experience": "8 il",
+    "price": "7",
+    "portfolio": "https://ilkinbaghir.wixsite.com/baghirlidesign/portfolio",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      5,
+      6,
+      8,
+      9
+    ],
+    "languages": []
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 133,
+  "fields": {
+    "created": "2024-11-22T10:40:45.347Z",
+    "updated": "2024-11-22T10:40:45.347Z",
+    "full_name": "Bəylər İbrahimov",
+    "email": "dev.ibrahimov@gmail.com",
+    "phone": "994773294262",
+    "education": "",
+    "experience": "",
+    "price": "350",
+    "portfolio": "https://lumusoft.com/portfolio",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      1,
+      2
+    ],
+    "languages": []
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 134,
+  "fields": {
+    "created": "2024-11-22T18:28:33.341Z",
+    "updated": "2024-11-23T12:13:38.563Z",
+    "full_name": "Qızxanım Muğalzadə",
+    "email": "gizkh.mughal@gmail.com",
+    "phone": "994552877223",
+    "education": "ADU",
+    "experience": "3 il",
+    "price": "200-1200",
+    "portfolio": null,
+    "file": "data-user/protfolio/2d8fd94f-ff9c-40ea-b7c4-ac299a3db9bb.pdf",
+    "message": "Whatsapp üzərindən əlaqə saxlaya bilərsiniz. Qiymət razılıq əsasında danışılır.",
+    "categories": [
+      1
+    ],
+    "professions": [
+      3,
+      4,
+      8,
+      23,
+      34
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 135,
+  "fields": {
+    "created": "2024-11-23T17:23:18.884Z",
+    "updated": "2024-11-23T17:23:18.884Z",
+    "full_name": "Əziz Rəhimli",
+    "email": "azizragimli222@gmail.com",
+    "phone": "994555722248",
+    "education": "Türkiyə, Giresun Üniversitesi, Beynəlxalq Münasibətlər",
+    "experience": "1,5 il",
+    "price": "20 AZN",
+    "portfolio": "",
+    "file": "data-user/protfolio/71b0db19-3993-494c-bbd2-37cea696374c.pdf",
+    "message": "19:00 dan sonra məmnuniyyətlə xidmət göstərə bilərəm.",
+    "categories": [],
+    "professions": [
+      34,
+      37
+    ],
+    "languages": [
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 136,
+  "fields": {
+    "created": "2024-11-23T18:36:15.037Z",
+    "updated": "2024-11-23T18:36:15.038Z",
+    "full_name": "Səadət Səfərli",
+    "email": "seadethebibqizi89@gmail.com",
+    "phone": "994506304668",
+    "education": "Jurnalist",
+    "experience": "14 il Jurnalist",
+    "price": "50 manat",
+    "portfolio": "https://www.instagram.com/reel/DCnv0AztyWO/?igsh=MXVqeDk1MzhqczJheg==",
+    "file": "data-user/protfolio/0b3da3ed-59fe-40a8-a489-2e91f0a5e663.mpeg",
+    "message": "Mobiloqrafiya və Reklam səsləndirməsi ilə məşğul oluram.",
+    "categories": [],
+    "professions": [
+      23,
+      35
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 137,
+  "fields": {
+    "created": "2024-11-23T22:12:36.016Z",
+    "updated": "2024-12-23T11:31:26.636Z",
+    "full_name": "Arzu Ahmedova",
+    "email": "ahmedovaarzu430@gmail.con",
+    "phone": "994555528399",
+    "education": "Sosial iş / OYU",
+    "experience": "4 il",
+    "price": "Sadədən-mürəkəbbə doğru 25 azn-dən başlayaraq",
+    "portfolio": "https://www.instagram.com/lingrphy.portfolio?igsh=MTR3ZTE3MXZmc3JyYQ==",
+    "file": "",
+    "message": "",
+    "categories": [
+      3,
+      4
+    ],
+    "professions": [
+      23
+    ],
+    "languages": [
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 138,
+  "fields": {
+    "created": "2024-11-24T10:10:07.582Z",
+    "updated": "2024-11-24T10:10:07.582Z",
+    "full_name": "Pəri Məmmədova",
+    "email": "parimammadova23@gmail.com",
+    "phone": "994509785966",
+    "education": "Azərbaycan Kooperasiya Universiteti",
+    "experience": "Kapital bank , dizayn ekspert mərkəzi , UX Researcher",
+    "price": "500",
+    "portfolio": "",
+    "file": "data-user/protfolio/076f59ed-fc09-4484-9087-894ea2d46722.mp4",
+    "message": "Hal-hazırda portfoilomu bölüşə bilmirəm.Lakin instagram sosial şəbəkəsində müəyyən kütləyə sahib blogum var.Və işlərim oradadır.Ümid varam əməkdaşlıq etmək üçün dəvət edərsiniz.",
+    "categories": [],
+    "professions": [
+      4,
+      14
+    ],
+    "languages": [
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 139,
+  "fields": {
+    "created": "2024-11-24T10:10:10.703Z",
+    "updated": "2024-11-24T10:10:10.703Z",
+    "full_name": "Pəri Məmmədova",
+    "email": "parimammadova23@gmail.com",
+    "phone": "994509785966",
+    "education": "Azərbaycan Kooperasiya Universiteti",
+    "experience": "Kapital bank , dizayn ekspert mərkəzi , UX Researcher",
+    "price": "500",
+    "portfolio": "",
+    "file": "data-user/protfolio/2f8b4bb1-f259-463a-b9f4-b049863950f0.mp4",
+    "message": "Hal-hazırda portfoilomu bölüşə bilmirəm.Lakin instagram sosial şəbəkəsində müəyyən kütləyə sahib blogum var.Və işlərim oradadır.Ümid varam əməkdaşlıq etmək üçün dəvət edərsiniz.",
+    "categories": [],
+    "professions": [
+      4,
+      14
+    ],
+    "languages": [
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 140,
+  "fields": {
+    "created": "2024-11-24T10:10:11.785Z",
+    "updated": "2024-11-24T10:10:11.785Z",
+    "full_name": "Pəri Məmmədova",
+    "email": "parimammadova23@gmail.com",
+    "phone": "994509785966",
+    "education": "Azərbaycan Kooperasiya Universiteti",
+    "experience": "Kapital bank , dizayn ekspert mərkəzi , UX Researcher",
+    "price": "500",
+    "portfolio": "",
+    "file": "data-user/protfolio/2d347be4-dccc-4780-88c7-f025119d1735.mp4",
+    "message": "Hal-hazırda portfoilomu bölüşə bilmirəm.Lakin instagram sosial şəbəkəsində müəyyən kütləyə sahib blogum var.Və işlərim oradadır.Ümid varam əməkdaşlıq etmək üçün dəvət edərsiniz.",
+    "categories": [],
+    "professions": [
+      4,
+      14
+    ],
+    "languages": [
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 141,
+  "fields": {
+    "created": "2024-11-24T10:10:14.165Z",
+    "updated": "2024-11-24T10:10:14.165Z",
+    "full_name": "Pəri Məmmədova",
+    "email": "parimammadova23@gmail.com",
+    "phone": "994509785966",
+    "education": "Azərbaycan Kooperasiya Universiteti",
+    "experience": "Kapital bank , dizayn ekspert mərkəzi , UX Researcher",
+    "price": "500",
+    "portfolio": "",
+    "file": "data-user/protfolio/762f518c-c82c-439f-9810-c67394a934e0.mp4",
+    "message": "Hal-hazırda portfoilomu bölüşə bilmirəm.Lakin instagram sosial şəbəkəsində müəyyən kütləyə sahib blogum var.Və işlərim oradadır.Ümid varam əməkdaşlıq etmək üçün dəvət edərsiniz.",
+    "categories": [],
+    "professions": [
+      4,
+      14
+    ],
+    "languages": [
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 142,
+  "fields": {
+    "created": "2024-11-24T13:36:42.978Z",
+    "updated": "2024-11-24T13:36:42.978Z",
+    "full_name": "Emil Miriyev",
+    "email": "emil.miriyev345@gmail.com",
+    "phone": "994557967362",
+    "education": "UNEC / Maliyyə",
+    "experience": "2 il",
+    "price": "30 azn",
+    "portfolio": "",
+    "file": "data-user/protfolio/ff3b8547-e573-49ee-8c05-21f6e1238497.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      3,
+      8,
+      9,
+      20,
+      21
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 143,
+  "fields": {
+    "created": "2024-11-24T15:47:13.224Z",
+    "updated": "2024-11-24T15:47:13.225Z",
+    "full_name": "Fatime Qasimova",
+    "email": "fatimeqasimova774@gmail.com",
+    "phone": "994706886665",
+    "education": "UNEC",
+    "experience": "FalconX,Beyli Media,Rast group,Duyme agency",
+    "price": "600",
+    "portfolio": "https://www.linkedin.com/in/fatime-qasimova-0210b222b/",
+    "file": "data-user/protfolio/58024e94-7c6e-4e23-853f-623c8a88359e.pdf",
+    "message": "Mən bu sahədə təcrübəli bir SMM və rəqəmsal marketinq mütəxəssisiyəm. Sosial media hesablarınızın inkişafı, brend tanıtımı və məqsədli auditoriya ilə effektiv əlaqələr qurmaq üçün sizə dəstək ola bilərəm. İşinizi yüksəltmək və rəqəmsal dünyada iz qoymaq istəyirsinizsə, birlikdə çalışmaqdan məmnun olaram!",
+    "categories": [],
+    "professions": [
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      20,
+      21,
+      23,
+      27,
+      28
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 144,
+  "fields": {
+    "created": "2024-11-24T17:36:01.567Z",
+    "updated": "2024-11-24T17:36:01.567Z",
+    "full_name": "Afiq Ağakişizadə",
+    "email": "afiq.aghakishizade@gmail.com",
+    "phone": "994553469924",
+    "education": "Menecment /Azərbaycan Dövlət İqtisad Universiteti",
+    "experience": "2 ay Asan Könüllü,  2 il Satış təmsilçisi, 2 il Təlim Akademiyası Qurucusu və Hal-hazırda 2 il yarım Freelancer işləyirəm.",
+    "price": "Konkret bir qiymət yoxdur, iş görüləcək adama, video uzunluğuna və tərzinə görə dəyişir.",
+    "portfolio": "https://www.behance.net/afiqaghakisi",
+    "file": "data-user/protfolio/19e67db1-dd22-4b73-bf5f-0b21d603b343.pdf",
+    "message": "Sosial şəbəkə üçün link punktu da əlavə etsəydiniz yaxşı olardı. Çünki Sosial şəbəkələrdə trendlərə uyğun işlər var. Behance'dakılar isə fərqlidir.",
+    "categories": [],
+    "professions": [
+      7,
+      12,
+      15
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 145,
+  "fields": {
+    "created": "2024-11-24T19:36:09.707Z",
+    "updated": "2024-11-24T19:36:09.707Z",
+    "full_name": "Ilgar Akhundov",
+    "email": "ilgar.akhundoff@gmail.com",
+    "phone": "994516200011",
+    "education": "Code Academy / Windows and Linux Server Administrator",
+    "experience": "1 il Helpdesk, 3 il Server Administrator",
+    "price": "30-400",
+    "portfolio": "https://www.linkedin.com/in/ilgar-akhundov-7ab512222?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    "file": "",
+    "message": "HPE, Dell, Lenovo serverlərinə Windows, Linux Serverlərin yazılması, İP Telefoniya qurulması və dəstəyi, Microsoft Exchange servinin qurulması və idarə olunması, Cisco, HP, Zyxel və s. switchlərin quraşdırılması, Vlanların idarəsi, Cisco, Mikrotik, Kerio, Fortigate, Pfsense və s. router və firewalların düzgün şəkildə qurulması və kənar hücumlardan qorunması, VPN-lərin qurulması. Qısacası İT sahəsində Administrator səviyyəsində hər şey :)",
+    "categories": [],
+    "professions": [
+      36
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 146,
+  "fields": {
+    "created": "2024-11-25T06:56:22.384Z",
+    "updated": "2024-11-25T06:56:22.384Z",
+    "full_name": "Kamal Aliyev",
+    "email": "kamal.eliyev99@gmail.com",
+    "phone": "994775437800",
+    "education": "ADNSU - Elektrik mühəndisliyi",
+    "experience": "2 il",
+    "price": "işə görə dəyişir",
+    "portfolio": "https://www.linkedin.com/in/kamal-aliyev-b36a1a255",
+    "file": "data-user/protfolio/f2d2abaf-782b-43f5-825f-013cc8c023f6.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      1,
+      2
+    ],
+    "languages": []
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 147,
+  "fields": {
+    "created": "2024-11-25T10:16:56.996Z",
+    "updated": "2024-11-25T10:16:56.996Z",
+    "full_name": "Murad Suleymanov",
+    "email": "muradsuleymannov@gmail.com",
+    "phone": "994992002122",
+    "education": "Qrafik dizayn",
+    "experience": "4 il",
+    "price": "Post dizayn 15₼, Motion Qrafik Dizayn 150₼",
+    "portfolio": "https://www.behance.net/muradsuley5338",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      5,
+      6
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 148,
+  "fields": {
+    "created": "2024-11-25T14:37:15.906Z",
+    "updated": "2024-11-25T14:37:15.907Z",
+    "full_name": "Pərviz Aslanov",
+    "email": "pervizslnv@gmail.com",
+    "phone": "994558834113",
+    "education": "Logistika",
+    "experience": "UI/UX dizayn üzrə 3+ təcrübəyə sahibəm",
+    "price": "Razılaşma yolu ilə",
+    "portfolio": "https://parvizslnv.figweb.site/",
+    "file": "data-user/protfolio/6dc707c4-1a4c-4792-b5e5-39ba257ed5fb.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 149,
+  "fields": {
+    "created": "2024-11-25T14:38:06.371Z",
+    "updated": "2024-12-23T10:29:06.197Z",
+    "full_name": "İlhami Şahbazlı",
+    "email": "ilhamisahbazli@gmail.com",
+    "phone": "994552340450",
+    "education": "Orta",
+    "experience": "12 il",
+    "price": "100 azn",
+    "portfolio": "https://www.instagram.com/ilhamishahbazli?igsh=MWg3ZGlxZ3I4aHZ0ag==",
+    "file": "",
+    "message": "Kamera sony a7 iii\r\nKamera canon rp\r\nLens canon 24-105mm f4\r\nLens sigma 16mm f1.4   \r\nLens sigma 35mm d1.4\r\nIsglar godox sl60w \r\nStablizator gimbal zyhuin crane 2\r\nEdit proqrami adobe premier pro",
+    "categories": [
+      2
+    ],
+    "professions": [
+      12
+    ],
+    "languages": [
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 150,
+  "fields": {
+    "created": "2024-11-26T06:53:29.733Z",
+    "updated": "2024-11-26T06:53:29.733Z",
+    "full_name": "Nəzrin İsgəndərova",
+    "email": "isgnezrin@gmail.com",
+    "phone": "994708006030",
+    "education": "Kompüter mühəndisliyi, Milli Aviasiya Akademiyası",
+    "experience": "1il",
+    "price": "",
+    "portfolio": "https://www.linkedin.com/in/nazrin-isgandarova-4104841a6/",
+    "file": "data-user/protfolio/86df9c4f-e2ba-4daf-ae78-733d1d7e3a31.png",
+    "message": "",
+    "categories": [],
+    "professions": [
+      1
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 151,
+  "fields": {
+    "created": "2024-11-27T14:08:04.582Z",
+    "updated": "2024-11-27T14:08:04.582Z",
+    "full_name": "Ali Huseynov",
+    "email": "alihsynv19@gmail.com",
+    "phone": "994507913279",
+    "education": "Baku Design Center",
+    "experience": "3+",
+    "price": "https://www.behance.net/Ali_Huseynov",
+    "portfolio": "https://www.behance.net/Ali_Huseynov",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      5,
+      6,
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 152,
+  "fields": {
+    "created": "2024-11-27T15:19:05.092Z",
+    "updated": "2024-11-27T15:19:05.092Z",
+    "full_name": "Rauf Mirzaliyev",
+    "email": "raufmirzaliyev5@gmail.com",
+    "phone": "994709898002",
+    "education": "Code Academy",
+    "experience": "4 il",
+    "price": "150-200",
+    "portfolio": "https://www.linkedin.com/in/rauf-mirzaliyev/",
+    "file": "data-user/protfolio/e923da4e-b45a-4795-aa88-56a8c6f9474e.pdf",
+    "message": "Ümumi şirkətə, əməkdaşlara bütün növ IT texniki dəstəyin göstərilməsi. \"Anydesk\" vasitəsi ilə uzaqdan baglanma ile dəstək verilməsi.",
+    "categories": [],
+    "professions": [
+      36
+    ],
+    "languages": [
+      1,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 153,
+  "fields": {
+    "created": "2024-11-27T19:07:51.495Z",
+    "updated": "2024-11-27T19:07:51.495Z",
+    "full_name": "Baloğlan Qasımov",
+    "email": "baloghlangasimovv@gmail.com",
+    "phone": "994996991515",
+    "education": "ADNSU Kompüter Elmləri tədris ing dilində",
+    "experience": "Webluna Front end, Yelo bank Back end",
+    "price": "400",
+    "portfolio": "https://www.linkedin.com/in/baloghlan-gasimov-228aa8251?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
+    "file": "",
+    "message": "Hazıram yeni tasklar və remote işlər üçün",
+    "categories": [],
+    "professions": [
+      2
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 154,
+  "fields": {
+    "created": "2024-11-27T21:19:46.412Z",
+    "updated": "2024-11-27T21:19:46.412Z",
+    "full_name": "Ləman Quluzadə",
+    "email": "guluzadalaman@gmail.com",
+    "phone": "994559142635",
+    "education": "Milli Aviasiya Akademiyası/Aerokosmik monitorinq",
+    "experience": "UX UI dizayn üzrə 1il, Marketinq üzrə 1.5 ildən çox təcrübəm var",
+    "price": "Videoçəkiliş+edit hər video üçün 60 azn. Yalnız edit 30 azn",
+    "portfolio": "",
+    "file": "data-user/protfolio/85783f59-4e69-44bd-a6ff-333c9e34d3bd.pdf",
+    "message": "İstər SMM, istərsə də mobiloqraf sahəsində öz bacarığımı və həvəsimi maksimum ortaya qoyuram. Özümün şəxsi foto səhifəm də olduğu üçün, gördüyüm işlərin maraqlı və göz oxşaması vacibdir.",
+    "categories": [],
+    "professions": [
+      4,
+      11,
+      14,
+      18,
+      23
+    ],
+    "languages": [
+      1,
+      2
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 155,
+  "fields": {
+    "created": "2024-11-28T06:39:22.539Z",
+    "updated": "2024-11-28T06:39:22.539Z",
+    "full_name": "Rəvan Beybudov",
+    "email": "ravanbeybudov@gmail.com",
+    "phone": "994997319973",
+    "education": "",
+    "experience": "",
+    "price": "",
+    "portfolio": "",
+    "file": "data-user/protfolio/77e44c9c-67cd-4502-93f6-61c85b9e399a.pdf",
+    "message": "Salam. İş başına qiymət və digər detalları qeyd etməməyimin səbəbi sizinlə CV-mi paylaşmaqdır. Detallı məlumat üçün üz-üzə görüşməyi və sizinlə əsasən layihə haqqında ətraflı müzakirə aparmağı səbirsizliklə gözləyirəm. Diqqətinizi və zamanınızı ayırdığınız üçün öncədən təşəkkür edirəm!",
+    "categories": [],
+    "professions": [
+      21,
+      26,
+      36
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 156,
+  "fields": {
+    "created": "2024-11-28T14:37:00.384Z",
+    "updated": "2024-11-28T14:37:00.384Z",
+    "full_name": "Fatima Aliyeva",
+    "email": "designer.fatimaa@gmail.com",
+    "phone": "994552819802",
+    "education": "Sənaye və Texnologiya kolleci",
+    "experience": "2 il",
+    "price": "50 azn",
+    "portfolio": "https://www.behance.net/fatimalyva",
+    "file": "data-user/protfolio/68ee93c8-939d-48ad-9ec3-db867f6a4352.pdf",
+    "message": "2il təcrübəsi olan bir qrafik dizayner kimi mən brendinq, rəqəmsal dizayn və çap mediasını özündə birləşdirən çox yönlü bacarıqlar dəsti hazırlamışam. Photoshop, Illustrator və InDesign daxil olmaqla Adobe Creative Suite-də bacarığım həm müştəri ehtiyaclarına, həm də brend şəxsiyyətinə uyğun gələn cəlbedici vizuallar yaradıram.",
+    "categories": [],
+    "professions": [
+      5,
+      6
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 157,
+  "fields": {
+    "created": "2024-11-28T14:37:04.658Z",
+    "updated": "2024-11-28T14:37:04.658Z",
+    "full_name": "Fatima Aliyeva",
+    "email": "designer.fatimaa@gmail.com",
+    "phone": "994552819802",
+    "education": "Sənaye və Texnologiya kolleci",
+    "experience": "2 il",
+    "price": "50 azn",
+    "portfolio": "https://www.behance.net/fatimalyva",
+    "file": "data-user/protfolio/4daa597b-6369-4189-b654-a5f8f2b33dfa.pdf",
+    "message": "2il təcrübəsi olan bir qrafik dizayner kimi mən brendinq, rəqəmsal dizayn və çap mediasını özündə birləşdirən çox yönlü bacarıqlar dəsti hazırlamışam. Photoshop, Illustrator və InDesign daxil olmaqla Adobe Creative Suite-də bacarığım həm müştəri ehtiyaclarına, həm də brend şəxsiyyətinə uyğun gələn cəlbedici vizuallar yaradıram.",
+    "categories": [],
+    "professions": [
+      5,
+      6
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 158,
+  "fields": {
+    "created": "2024-11-28T14:37:05.281Z",
+    "updated": "2024-11-28T14:37:05.281Z",
+    "full_name": "Fatima Aliyeva",
+    "email": "designer.fatimaa@gmail.com",
+    "phone": "994552819802",
+    "education": "Sənaye və Texnologiya kolleci",
+    "experience": "2 il",
+    "price": "50 azn",
+    "portfolio": "https://www.behance.net/fatimalyva",
+    "file": "data-user/protfolio/26b3c4e3-1452-4bba-9e01-c46ca54da3fe.pdf",
+    "message": "2il təcrübəsi olan bir qrafik dizayner kimi mən brendinq, rəqəmsal dizayn və çap mediasını özündə birləşdirən çox yönlü bacarıqlar dəsti hazırlamışam. Photoshop, Illustrator və InDesign daxil olmaqla Adobe Creative Suite-də bacarığım həm müştəri ehtiyaclarına, həm də brend şəxsiyyətinə uyğun gələn cəlbedici vizuallar yaradıram.",
+    "categories": [],
+    "professions": [
+      5,
+      6
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 159,
+  "fields": {
+    "created": "2024-11-28T14:37:05.502Z",
+    "updated": "2024-11-28T14:37:05.502Z",
+    "full_name": "Fatima Aliyeva",
+    "email": "designer.fatimaa@gmail.com",
+    "phone": "994552819802",
+    "education": "Sənaye və Texnologiya kolleci",
+    "experience": "2 il",
+    "price": "50 azn",
+    "portfolio": "https://www.behance.net/fatimalyva",
+    "file": "data-user/protfolio/09e2ce0b-d22b-43e0-b0ed-978e422c57c6.pdf",
+    "message": "2il təcrübəsi olan bir qrafik dizayner kimi mən brendinq, rəqəmsal dizayn və çap mediasını özündə birləşdirən çox yönlü bacarıqlar dəsti hazırlamışam. Photoshop, Illustrator və InDesign daxil olmaqla Adobe Creative Suite-də bacarığım həm müştəri ehtiyaclarına, həm də brend şəxsiyyətinə uyğun gələn cəlbedici vizuallar yaradıram.",
+    "categories": [],
+    "professions": [
+      5,
+      6
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 160,
+  "fields": {
+    "created": "2024-11-29T23:18:45.027Z",
+    "updated": "2024-11-29T23:18:45.028Z",
+    "full_name": "Aytac Səlimli",
+    "email": "aytajes@code.edu.az",
+    "phone": "994775727098",
+    "education": "Bakı Dövlət Universiteti-Kompüter elmləri, Azərbaycan Universiteti-Master-Kompüter elmləri, Code Academy-Graphic and Web designer(honour degree)",
+    "experience": "2 il",
+    "price": "Web dizayner olaraq müraciətimdə iş başına qiymət səhifə sayından asılı olaraq dəyişir",
+    "portfolio": "https://www.behance.net/salymly",
+    "file": "data-user/protfolio/5b837613-27ff-4a17-9ca9-b614f05643ed.pdf",
+    "message": "Portfoliomda paylaşdığım işlərdən web üzrə hazırladığım saytlardan 6-sı real və hazırda işlək saytdır. \n1.Emek Engineering\n2.Baku Inform \n3.Sirr cake house\n4.Orxideya menu\n5.Naftalan\n6.Pro Service",
+    "categories": [],
+    "professions": [
+      5,
+      18
+    ],
+    "languages": [
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 161,
+  "fields": {
+    "created": "2024-11-29T23:38:27.304Z",
+    "updated": "2024-11-29T23:38:27.304Z",
+    "full_name": "Kenan Memmedov",
+    "email": "madeinbaku2017@gmail.com",
+    "phone": "994774604120",
+    "education": "240 sayli orta mekteb",
+    "experience": "10 il",
+    "price": "100 azn",
+    "portfolio": "",
+    "file": "data-user/protfolio/de009836-5698-4620-9587-21e78dc57f1c.mp4",
+    "message": "Avadanliqlarim. Canon R (lens 24-105, 24-70, 50mm 1.8 ve s ) stablizator dji ronin rs 4. Mikrafon yaxa boya m1. Softbox isiglanma ve s",
+    "categories": [],
+    "professions": [
+      12
+    ],
+    "languages": [
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 162,
+  "fields": {
+    "created": "2024-11-29T23:38:50.465Z",
+    "updated": "2024-11-29T23:38:50.466Z",
+    "full_name": "Kenan Memmedov",
+    "email": "madeinbaku2017@gmail.com",
+    "phone": "994774604120",
+    "education": "240 sayli orta mekteb",
+    "experience": "10 il",
+    "price": "100 azn",
+    "portfolio": "",
+    "file": "data-user/protfolio/d7c83178-cbe9-4d9f-aa1c-bde79b927b11.mp4",
+    "message": "Avadanliqlarim. Canon R (lens 24-105, 24-70, 50mm 1.8 ve s ) stablizator dji ronin rs 4. Mikrafon yaxa boya m1. Softbox isiglanma ve s",
+    "categories": [],
+    "professions": [
+      12
+    ],
+    "languages": [
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 163,
+  "fields": {
+    "created": "2024-11-29T23:38:53.787Z",
+    "updated": "2024-11-29T23:38:53.787Z",
+    "full_name": "Kenan Memmedov",
+    "email": "madeinbaku2017@gmail.com",
+    "phone": "994774604120",
+    "education": "240 sayli orta mekteb",
+    "experience": "10 il",
+    "price": "100 azn",
+    "portfolio": "",
+    "file": "data-user/protfolio/318a0d26-4b14-4ad0-a3a2-d764a41bc69e.mp4",
+    "message": "Avadanliqlarim. Canon R (lens 24-105, 24-70, 50mm 1.8 ve s ) stablizator dji ronin rs 4. Mikrafon yaxa boya m1. Softbox isiglanma ve s",
+    "categories": [],
+    "professions": [
+      12
+    ],
+    "languages": [
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 164,
+  "fields": {
+    "created": "2024-11-30T09:34:12.033Z",
+    "updated": "2024-11-30T09:34:12.042Z",
+    "full_name": "Rəvanə Əhmədova",
+    "email": "ahmadova.ravana1@gmail.com",
+    "phone": "994519403353",
+    "education": "BDU",
+    "experience": "1",
+    "price": "",
+    "portfolio": "https://www.behance.net/revanaa",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 165,
+  "fields": {
+    "created": "2024-12-04T18:48:31.142Z",
+    "updated": "2024-12-04T18:48:31.143Z",
+    "full_name": "Namazova Fərqanə",
+    "email": "namazovafargana@gmail.com",
+    "phone": "994055359694",
+    "education": "Baku Design Centr.UX/UI",
+    "experience": "Yoxdur",
+    "price": "Minimumdan başlayır",
+    "portfolio": "https://www.behance.net/fargananamazova_",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 166,
+  "fields": {
+    "created": "2024-12-05T08:07:36.375Z",
+    "updated": "2024-12-05T08:07:36.375Z",
+    "full_name": "Asya Jafarli",
+    "email": "asyagafarli35@gmail.com",
+    "phone": "994514879887",
+    "education": "Bakı Dövlət Üniversiteti",
+    "experience": "3il",
+    "price": "200-500azn",
+    "portfolio": "https://www.behance.net/asyajafarli1",
+    "file": "data-user/protfolio/28617da5-2b54-4011-a0a5-48d64a37809e.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 167,
+  "fields": {
+    "created": "2024-12-05T10:52:12.458Z",
+    "updated": "2024-12-05T10:52:12.458Z",
+    "full_name": "Əlirza Əlizadə",
+    "email": "alirzalizada@gmail.com",
+    "phone": "994503992614",
+    "education": "Azərbaycan Turizm və Menecement Universitetində Biznesin təşkili və idarə edilməsi ixtisasında, magistr pilləsində təhsil alıram.",
+    "experience": "4 illik layihələrin idarə edilməsi və tədbirlərin təşkilində zəngin təcrübəyə malik biriyəm. Müxtəlif kreativ və reklam agentliklərində Account Manager olaraq çalışmış, müştəri məmnuniyyətini təmin etməklə yanaşı, layihələrin uğurla həyata keçirilməsini koordinasiya etmişəm. Yaradıcılıq sahəsində təcrübəm mətn yazarlığında da özünü göstərir. Fəaliyyətim müddətində bir çox şirkətlərin sosial media strategiyalarının əsasını təşkil edən kontentlər hazırlamış, onların onlayn imicinin gücləndirilməsinə töhfə vermişəm. Həvəskar foto model olaraq, vizual yaradıcılıq sahəsində də fərqlənirəm. Instagram platformasında (@elirza.official) şəxsi layihələrimdə iştirak edir, fotolarımın ideya konseptlərini özüm tərtib edirəm.",
+    "price": "500-1000",
+    "portfolio": "",
+    "file": "data-user/protfolio/016ced3c-1bbc-4bcc-a15d-3a783a727ba1.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      9,
+      21,
+      34
+    ],
+    "languages": []
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 168,
+  "fields": {
+    "created": "2024-12-05T18:10:32.445Z",
+    "updated": "2024-12-05T18:10:32.445Z",
+    "full_name": "Nermin Memmedova",
+    "email": "narmin.mammadova089@gmail.com",
+    "phone": "994503968985",
+    "education": "Baki Dovlet Universiteti",
+    "experience": "1",
+    "price": "isden asili",
+    "portfolio": "https://portfolio-narminmammadova1s-projects.vercel.app/#header",
+    "file": "data-user/protfolio/1efb30e7-8fc8-488a-875d-8f7778f89ed2.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      1
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 169,
+  "fields": {
+    "created": "2024-12-05T19:20:50.113Z",
+    "updated": "2024-12-05T19:20:50.113Z",
+    "full_name": "Kamal Mehmanzadə",
+    "email": "kamalmehmanzade57@gmail.com",
+    "phone": "994513289855",
+    "education": "Bakı Mühəndislik Universiteti və IT Brains Academy",
+    "experience": "İşartı MMC - Qrafik dizayner. In Tıme Trade MMC - Qrafik dizayner. Guys Group - Təcrübəçi Qrafik dizayner",
+    "price": "",
+    "portfolio": "https://www.behance.net/kamalmehmanzade",
+    "file": "",
+    "message": "Qrafik dizayner olaraq rahat şəkildə yaradıcılığımı və dizayn bacarıqlarımı birləşdirib, əməkdaşlıq etdiyim şəxslərə və ya müəssisələrə töhfələrimi verməyə hazıram",
+    "categories": [],
+    "professions": [
+      5
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 170,
+  "fields": {
+    "created": "2024-12-05T19:20:50.144Z",
+    "updated": "2024-12-05T19:20:50.144Z",
+    "full_name": "Kamal Mehmanzadə",
+    "email": "kamalmehmanzade57@gmail.com",
+    "phone": "994513289855",
+    "education": "Bakı Mühəndislik Universiteti və IT Brains Academy",
+    "experience": "İşartı MMC - Qrafik dizayner. In Tıme Trade MMC - Qrafik dizayner. Guys Group - Təcrübəçi Qrafik dizayner",
+    "price": "",
+    "portfolio": "https://www.behance.net/kamalmehmanzade",
+    "file": "",
+    "message": "Qrafik dizayner olaraq rahat şəkildə yaradıcılığımı və dizayn bacarıqlarımı birləşdirib, əməkdaşlıq etdiyim şəxslərə və ya müəssisələrə töhfələrimi verməyə hazıram",
+    "categories": [],
+    "professions": [
+      5
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 171,
+  "fields": {
+    "created": "2024-12-05T19:20:50.164Z",
+    "updated": "2024-12-05T19:20:50.164Z",
+    "full_name": "Kamal Mehmanzadə",
+    "email": "kamalmehmanzade57@gmail.com",
+    "phone": "994513289855",
+    "education": "Bakı Mühəndislik Universiteti və IT Brains Academy",
+    "experience": "İşartı MMC - Qrafik dizayner. In Tıme Trade MMC - Qrafik dizayner. Guys Group - Təcrübəçi Qrafik dizayner",
+    "price": "",
+    "portfolio": "https://www.behance.net/kamalmehmanzade",
+    "file": "",
+    "message": "Qrafik dizayner olaraq rahat şəkildə yaradıcılığımı və dizayn bacarıqlarımı birləşdirib, əməkdaşlıq etdiyim şəxslərə və ya müəssisələrə töhfələrimi verməyə hazıram",
+    "categories": [],
+    "professions": [
+      5
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 172,
+  "fields": {
+    "created": "2024-12-05T19:20:50.182Z",
+    "updated": "2024-12-05T19:20:50.182Z",
+    "full_name": "Kamal Mehmanzadə",
+    "email": "kamalmehmanzade57@gmail.com",
+    "phone": "994513289855",
+    "education": "Bakı Mühəndislik Universiteti və IT Brains Academy",
+    "experience": "İşartı MMC - Qrafik dizayner. In Tıme Trade MMC - Qrafik dizayner. Guys Group - Təcrübəçi Qrafik dizayner",
+    "price": "",
+    "portfolio": "https://www.behance.net/kamalmehmanzade",
+    "file": "",
+    "message": "Qrafik dizayner olaraq rahat şəkildə yaradıcılığımı və dizayn bacarıqlarımı birləşdirib, əməkdaşlıq etdiyim şəxslərə və ya müəssisələrə töhfələrimi verməyə hazıram",
+    "categories": [],
+    "professions": [
+      5
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 173,
+  "fields": {
+    "created": "2024-12-05T19:20:50.199Z",
+    "updated": "2024-12-05T19:20:50.199Z",
+    "full_name": "Kamal Mehmanzadə",
+    "email": "kamalmehmanzade57@gmail.com",
+    "phone": "994513289855",
+    "education": "Bakı Mühəndislik Universiteti və IT Brains Academy",
+    "experience": "İşartı MMC - Qrafik dizayner. In Tıme Trade MMC - Qrafik dizayner. Guys Group - Təcrübəçi Qrafik dizayner",
+    "price": "",
+    "portfolio": "https://www.behance.net/kamalmehmanzade",
+    "file": "",
+    "message": "Qrafik dizayner olaraq rahat şəkildə yaradıcılığımı və dizayn bacarıqlarımı birləşdirib, əməkdaşlıq etdiyim şəxslərə və ya müəssisələrə töhfələrimi verməyə hazıram",
+    "categories": [],
+    "professions": [
+      5
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 174,
+  "fields": {
+    "created": "2024-12-05T19:20:50.245Z",
+    "updated": "2024-12-05T19:20:50.245Z",
+    "full_name": "Kamal Mehmanzadə",
+    "email": "kamalmehmanzade57@gmail.com",
+    "phone": "994513289855",
+    "education": "Bakı Mühəndislik Universiteti və IT Brains Academy",
+    "experience": "İşartı MMC - Qrafik dizayner. In Tıme Trade MMC - Qrafik dizayner. Guys Group - Təcrübəçi Qrafik dizayner",
+    "price": "",
+    "portfolio": "https://www.behance.net/kamalmehmanzade",
+    "file": "",
+    "message": "Qrafik dizayner olaraq rahat şəkildə yaradıcılığımı və dizayn bacarıqlarımı birləşdirib, əməkdaşlıq etdiyim şəxslərə və ya müəssisələrə töhfələrimi verməyə hazıram",
+    "categories": [],
+    "professions": [
+      5
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 175,
+  "fields": {
+    "created": "2024-12-06T08:27:03.643Z",
+    "updated": "2024-12-06T08:27:03.643Z",
+    "full_name": "Nurlan İsmayıl",
+    "email": "nurismth@gmail.com",
+    "phone": "994519111717",
+    "education": "Sankt-Peterburq Dövlət Texnologiya və Dizayn Universiteti",
+    "experience": "5 il",
+    "price": "200 AZN",
+    "portfolio": "https://www.linkedin.com/nurismth/",
+    "file": "",
+    "message": "Qeyd olunan qiymət şərtidir. Qiymət təklifim işə, layihəyə görə dəyişkən ola bilər. İşi bilməmiş onu qiymətləndirmək yanlış olar, çünki kopiraytinq müxtəlif sahələri əhatə edir. Mənim həm mətn adaptasiyaları (ingilis, rus), redaktə, həm müxtəlif reklam məhsulları (buklet, brendvol, açıqcalar, flayerlər), həm yaradıcı sosial media postları (TikTok, Instagram Reels) üzrə 5 ildən artıq təcrübəm var. İşlərimdə tələb və təklifə görə yaradıcı yanaşmalarımla seçilirəm. Komandam var. Hazırda \"MPAY\" QSC-də Məzmun üzrə mütəxəssis kimi çalışıram.\n\nQEYD: İşlərin kommunikasiyasında yalnız sahənin başbilənlərinin əlaqə saxlaması xahiş olunur, xüsusilə, həqiqi marketoloqlar prioritetdir. Sahibkar, məhsul sahibi, CEO, qurucular - bir sözlə, bu şəxslər məhsulunu və xidmətini dərindən bilirsə, \"fərqli olsun\", \"kreativ olsun\" kimi arqumentlərlə deyil, aydın və səlis yazılmış briflə gəlirsə, yalnız bu halda əməkdaşlıqda razılığa gələcəm.",
+    "categories": [],
+    "professions": [
+      8,
+      9
+    ],
+    "languages": [
+      1,
+      2
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 176,
+  "fields": {
+    "created": "2024-12-08T22:05:20.036Z",
+    "updated": "2024-12-08T22:05:20.036Z",
+    "full_name": "Nigar Ələkbərli",
+    "email": "nigaralkberli7@gmail.com",
+    "phone": "994553908656",
+    "education": "dia",
+    "experience": "",
+    "price": "10",
+    "portfolio": "https://www.behance.net/gallery/188692389/Aromagia-perfume-branding",
+    "file": "data-user/protfolio/ad6fb81c-93fa-45a5-9485-4978de5aeceb.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      3,
+      5,
+      8
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 177,
+  "fields": {
+    "created": "2024-12-08T22:05:23.609Z",
+    "updated": "2024-12-08T22:05:23.609Z",
+    "full_name": "Nigar Ələkbərli",
+    "email": "nigaralkberli7@gmail.com",
+    "phone": "994553908656",
+    "education": "dia",
+    "experience": "",
+    "price": "10",
+    "portfolio": "https://www.behance.net/gallery/188692389/Aromagia-perfume-branding",
+    "file": "data-user/protfolio/d6f98750-d364-474b-b38f-3edefe941f39.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      3,
+      5,
+      8
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 178,
+  "fields": {
+    "created": "2024-12-09T04:58:17.732Z",
+    "updated": "2024-12-09T04:58:17.732Z",
+    "full_name": "Səma Məsimli",
+    "email": "mesimlisema@gmail.com",
+    "phone": "994508808711",
+    "education": "Qrafik dizayner Destech edu center",
+    "experience": "1 ildən çoxdur ki artıq qrafik dizayn uzre freelancer olaraq fealiyyet gosterirəm",
+    "price": "Logo 50-100-150 AZN arasi deyishir İnstagram post dizaynları mürəkkəb formada olarsa 30 AZN( bir ədəd) sadə formada 20 AZN",
+    "portfolio": "http://behance.net/semamesimli",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      5
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 179,
+  "fields": {
+    "created": "2024-12-09T10:40:53.261Z",
+    "updated": "2024-12-09T10:40:53.261Z",
+    "full_name": "Aysel İsgəndərova",
+    "email": "aysel.khayyam@gmail.com",
+    "phone": "994555908907",
+    "education": "İqtisadiyyat, Agile coaching, project manager",
+    "experience": "IT project manager, Business analysis specialist, Scrum Master, project manager",
+    "price": "-",
+    "portfolio": "",
+    "file": "data-user/protfolio/f7a85237-0231-4fea-9fef-2eea93dcd83d.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      21,
+      25
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 180,
+  "fields": {
+    "created": "2024-12-09T10:41:04.238Z",
+    "updated": "2024-12-09T10:41:04.239Z",
+    "full_name": "Aysel İsgəndərova",
+    "email": "aysel.khayyam@gmail.com",
+    "phone": "994555908907",
+    "education": "İqtisadiyyat, Agile coaching, project manager",
+    "experience": "IT project manager, Business analysis specialist, Scrum Master, project manager",
+    "price": "-",
+    "portfolio": "",
+    "file": "data-user/protfolio/ea9e72d1-8857-4cd8-8d80-fd2392a09fbb.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      21,
+      25
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 181,
+  "fields": {
+    "created": "2024-12-09T10:41:04.404Z",
+    "updated": "2024-12-09T10:41:04.404Z",
+    "full_name": "Aysel İsgəndərova",
+    "email": "aysel.khayyam@gmail.com",
+    "phone": "994555908907",
+    "education": "İqtisadiyyat, Agile coaching, project manager",
+    "experience": "IT project manager, Business analysis specialist, Scrum Master, project manager",
+    "price": "-",
+    "portfolio": "",
+    "file": "data-user/protfolio/d0d4438f-2d8a-4654-9593-3b8b315aedf5.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      21,
+      25
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 182,
+  "fields": {
+    "created": "2024-12-09T10:41:04.443Z",
+    "updated": "2024-12-09T10:41:04.443Z",
+    "full_name": "Aysel İsgəndərova",
+    "email": "aysel.khayyam@gmail.com",
+    "phone": "994555908907",
+    "education": "İqtisadiyyat, Agile coaching, project manager",
+    "experience": "IT project manager, Business analysis specialist, Scrum Master, project manager",
+    "price": "-",
+    "portfolio": "",
+    "file": "data-user/protfolio/a48e65ac-d1ea-44de-aed6-47006c11f395.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      21,
+      25
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 183,
+  "fields": {
+    "created": "2024-12-09T10:41:04.546Z",
+    "updated": "2024-12-09T10:41:04.546Z",
+    "full_name": "Aysel İsgəndərova",
+    "email": "aysel.khayyam@gmail.com",
+    "phone": "994555908907",
+    "education": "İqtisadiyyat, Agile coaching, project manager",
+    "experience": "IT project manager, Business analysis specialist, Scrum Master, project manager",
+    "price": "-",
+    "portfolio": "",
+    "file": "data-user/protfolio/495f7284-0875-405c-8ba1-74629cdb88cd.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      21,
+      25
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 184,
+  "fields": {
+    "created": "2024-12-09T10:41:05.305Z",
+    "updated": "2024-12-09T10:41:05.305Z",
+    "full_name": "Aysel İsgəndərova",
+    "email": "aysel.khayyam@gmail.com",
+    "phone": "994555908907",
+    "education": "İqtisadiyyat, Agile coaching, project manager",
+    "experience": "IT project manager, Business analysis specialist, Scrum Master, project manager",
+    "price": "-",
+    "portfolio": "",
+    "file": "data-user/protfolio/2e4c7763-c5b9-4b9d-8182-e46d6802137a.pdf",
+    "message": "-",
+    "categories": [],
+    "professions": [
+      21,
+      25
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 185,
+  "fields": {
+    "created": "2024-12-09T16:27:16.582Z",
+    "updated": "2024-12-09T16:27:16.583Z",
+    "full_name": "Şəfa Şükürova",
+    "email": "shukurova.shefa2002@gmail.com",
+    "phone": "994773183052",
+    "education": "Azərbaycan Dövlət Pedaqoji Universiteti Mexanika - Riyaziyyat",
+    "experience": "Codexpert Agency UX/UI Mentor",
+    "price": "800-1000",
+    "portfolio": "https://linktr.ee/shafa.shukurova",
+    "file": "data-user/protfolio/eab3ff9d-289f-4e48-a0a3-83d39380dec0.pdf",
+    "message": "",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 186,
+  "fields": {
+    "created": "2024-12-11T06:50:02.426Z",
+    "updated": "2024-12-11T06:50:02.427Z",
+    "full_name": "Hilal Sultanov",
+    "email": "sultanovhilal0@gmail.com",
+    "phone": "994554811772",
+    "education": "Rabitə və informasiya texnalogiyaları",
+    "experience": "6 il",
+    "price": "100 - 500",
+    "portfolio": "https://www.behance.net/sultanovhilal",
+    "file": "data-user/protfolio/18b0866e-bfde-4824-8cbe-3ef70098bb3d.pdf",
+    "message": "Artıq 6 ildir ki, Dizayner kimi fəaliyyət göstərirəm və peşə seçimimdən çox razıyam. Dizayn biliklərim: Qrafik dizayn, Motion dizayn, UI/UX dizayn, Manupulation dizayn, Abstrakt dizayn. \nƏlavə bacarıq və təcrübələrim: Youtube Adsense,B2B Sales, Project management, Biznesin idarə edilməsi, Kommunikasiya və Təqdimat bacarıqları. \nFəaliyyət göstərdiyim şirkətlər: Jedai Rəqəmsal Marketing Agentliyi, ZN media SMM, DataBite Rəqəmsal Marketing Agentliyi, Golango tədris mərkəzi (müəllim) və Azedu.az təhsil portalı,Codeart (müəllim),Texnobro (təsisçi)",
+    "categories": [],
+    "professions": [
+      5,
+      15,
+      23
+    ],
+    "languages": [
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 187,
+  "fields": {
+    "created": "2024-12-13T18:07:54.796Z",
+    "updated": "2024-12-13T18:07:54.796Z",
+    "full_name": "Çinarə Gülməmmədova",
+    "email": "gulmammadovachinara@gmail.com",
+    "phone": "994772171782",
+    "education": "Azərbaycan Dillər Universiteti, Matrix Academy (UX/UI dizayn)",
+    "experience": "10 il (digər sahə), 1.5 il dizayn sahəsi",
+    "price": "İşə görə dəyişir.",
+    "portfolio": "https://www.behance.net/chinara92c1",
+    "file": "",
+    "message": "Bir neçə startup layihələrdə də işləmişəm. Ən münasib qiymətlə, ən uyğun vizual həllər yaratmağa, və istifadəçi təcrübəsini daha da yaxşılaşdırmağa çalışacağam.",
+    "categories": [],
+    "professions": [
+      18
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 188,
+  "fields": {
+    "created": "2024-12-14T09:11:04.861Z",
+    "updated": "2024-12-14T09:11:04.861Z",
+    "full_name": "Şəbnəm Məmmədli",
+    "email": "sebnemmemmedli441@gmail.com",
+    "phone": "994503933172",
+    "education": "Kompüter Elmləri , Bakı Dövlət Universiteti",
+    "experience": "1.Bakı Dövlət Universitetində Web Developer 2.NanTech Proqramlaşdırma kursunda müəllim 3.Millisoft şirkətində Full Stack Developer 4.Isveren.az saytında QA Engineer",
+    "price": "Min 300",
+    "portfolio": "https://github.com/shebnem2003",
+    "file": "data-user/protfolio/897a1c7d-5e6f-4ce4-9275-d1c725c39af4.pdf",
+    "message": "Qeyd etdiyim kimi müəyyən qədər iş təcrübəm var həm şirkət daxilində həmdə freelance işləmişəm.\nHazırda da freelance axtarıram.\nTəşəkkürlər",
+    "categories": [],
+    "professions": [
+      1,
+      2,
+      38
+    ],
+    "languages": [
+      1,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 189,
+  "fields": {
+    "created": "2024-12-18T00:17:50.191Z",
+    "updated": "2024-12-18T00:17:50.191Z",
+    "full_name": "Farid Hamidov",
+    "email": "farid.hamidov@outlook.com",
+    "phone": "994507663197",
+    "education": "Tam orta",
+    "experience": "8 il",
+    "price": "25",
+    "portfolio": "http://bit.ly/hamidov-design",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [
+      5
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6,
+      12
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 190,
+  "fields": {
+    "created": "2024-12-18T12:51:05.879Z",
+    "updated": "2024-12-18T12:51:05.880Z",
+    "full_name": "Nilufər Aydınova",
+    "email": "niluferraydinova@gmail.com",
+    "phone": "994558977745",
+    "education": "Azərbaycan Dillər Universiteti",
+    "experience": "Layihə Meneceri kimi 1.5 ildir ki. təcrübəm var. Hakaton, tədbir, inkişaf xarakterli və sosial layihələr kimi proyektlər təşkil etmişəm. Kontent menecer kimi isə həm youtube kanalım var (self-employeed), həm də öz instagram səhifəmdə kontent yaradıram.",
+    "price": "Kontent Menecer üçün (20-50 azn), Layihə Meneceri üçün (300-500) layihədən asılı olaraq",
+    "portfolio": "https://www.linkedin.com/in/nilufer-aydinova",
+    "file": "data-user/protfolio/650c9d61-1941-4694-a625-5d5aec64c196.pdf",
+    "message": "Freelance şəkildə işləmək mənə çeviklik, yaradıcılıq və fərdi yanaşma tətbiq etmə imkanı verir. İş prosesində effektiv kommunikasiya, vaxtın idarə olunması və komanda motivasiyasını artırma kimi əsas bacarıqlara malikəm. Bundan əlavə, çətin vəziyyətlərdə problemin həlli və strateji planlama qabiliyyətim də müştərilərin gözləntilərini aşmağa kömək edir.\n\nMüştərilərimin ehtiyaclarına uyğun olaraq layihələri uğurla həyata keçirmək və dəyər yaratmaq üçün çalışıram. Sizə dəstək olmaqdan və əməkdaşlıq etməkdən məmnun olaram. Daha ətraflı məlumat üçün əlaqə saxlamağınızı səbirsizliklə gözləyirəm.",
+    "categories": [],
+    "professions": [
+      8,
+      21
+    ],
+    "languages": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+},
+{
+  "model": "data.datauser",
+  "pk": 191,
+  "fields": {
+    "created": "2024-12-25T08:19:49.729Z",
+    "updated": "2024-12-25T08:19:49.730Z",
+    "full_name": "Vəsilə Mahmudova",
+    "email": "mahmudovt51@gmail.com",
+    "phone": "994506314556",
+    "education": "",
+    "experience": "",
+    "price": "",
+    "portfolio": "https://www.behance.net/vasilamahmudova",
+    "file": "",
+    "message": "",
+    "categories": [],
+    "professions": [],
+    "languages": []
+  }
+},
+{
+  "model": "data.file",
+  "pk": 1,
+  "fields": {
+    "created": "2024-12-30T09:42:38.187Z",
+    "updated": "2024-12-30T12:22:32.225Z",
+    "file": "data/files/Yeni_il_oğurluğu_-_Süni_intellektlə_yazılmış_kitab.pdf"
+  }
+}
+]

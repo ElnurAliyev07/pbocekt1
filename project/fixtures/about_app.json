@@ -1,0 +1,66 @@
+[
+{
+  "model": "about.aboutus",
+  "pk": 1,
+  "fields": {
+    "created": "2024-12-31T10:40:34.676Z",
+    "updated": "2025-01-28T08:22:50.348Z",
+    "hero_image_overlay": "about/Haqqımızda_-_mediamarketinq.az.png",
+    "description": "MediaMarketinq.az iş və işçi idarəçiliyini sadə və səmərəli edən bir platformadır. Biz müştərilər və frilanserlər arasında körpü yaradaraq layihələrin uğurla həyata keçirilməsini təmin edirik.\r\n\r\nƏsas üstünlüklərimiz:\r\nLayihə idarəçiliyi: Tapşırıqların planlaşdırılması və izlənməsi.\r\nAvtomatlaşdırma: Sosial media postlarının planlaşdırılması və paylaşılması.\r\nFrilanserlər: Peşəkar frilanserlərdən keyfiyyətli xidmət.\r\nBackup sistemi: Layihələr üçün ehtiyat frilanser dəstəyi.\r\nMediaMarketinq.az ilə işlərinizi rahat idarə edin və hədəflərinizə çatın!"
+  }
+},
+{
+  "model": "about.statistics",
+  "pk": 1,
+  "fields": {
+    "created": "2024-12-31T10:40:34.678Z",
+    "updated": "2025-01-18T12:58:30.921Z",
+    "about_us": 1,
+    "freelancer": 150,
+    "projects": 20,
+    "company": 12,
+    "order": 14,
+    "number_of_hires": 7
+  }
+},
+{
+  "model": "about.punkt",
+  "pk": 1,
+  "fields": {
+    "created": "2024-12-31T10:40:34.681Z",
+    "updated": "2025-01-18T12:57:57.649Z",
+    "title": "Müxtəlif frilanserlərin bacarıqlarını bir araya gətirən iş paketləri seçin.",
+    "about": 1
+  }
+},
+{
+  "model": "about.punkt",
+  "pk": 2,
+  "fields": {
+    "created": "2024-12-31T10:40:34.682Z",
+    "updated": "2025-01-18T12:57:57.649Z",
+    "title": "Tapşırıqları izləyin, idarə edin və tamamlanan işlər üçün ödənişləri asanlıqla həll edin.",
+    "about": 1
+  }
+},
+{
+  "model": "about.punkt",
+  "pk": 3,
+  "fields": {
+    "created": "2024-12-31T10:40:34.683Z",
+    "updated": "2025-01-18T12:57:57.650Z",
+    "title": "İşlər gecikməsin deyə, hər tapşırıq üçün 3 ehtiyat frilanser təyin olunur.",
+    "about": 1
+  }
+},
+{
+  "model": "about.punkt",
+  "pk": 4,
+  "fields": {
+    "created": "2024-12-31T10:40:34.683Z",
+    "updated": "2025-01-18T12:57:57.651Z",
+    "title": "Postlarınızı Instagram, Facebook, TikTok və YouTube üçün öncədən planlayın və avtomatik paylaşın.",
+    "about": 1
+  }
+}
+]

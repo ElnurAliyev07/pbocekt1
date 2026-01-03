@@ -1,0 +1,52 @@
+from django.urls import path
+
+from .views import (
+    WorkspaceListCreateAPIView,
+    WorkspaceRetrieveUpdateDestroyAPIView,
+    WorkspaceCategoryListAPIView,
+    WorkspaceMemberRemoveView,
+    WorkspaceMemberRoleUpdateAPIView,
+    ProjectListCreateAPIView,
+    ProjectRetrieveUpdateDestoryAPIView,
+    ProjectMemberRemoveView,
+    ProjectMemberRoleUpdateAPIView,
+    TaskListCreateAPIView,
+    TaskRetriveUpdateDestroyAPIView,
+    TaskCompletedAPIView,
+    TaskAddMemberAPIView,
+    SubtaskListCreateAPIView,
+    SubtaskRetrieveUpdateDestroyAPIView,
+    SubtaskCompletedAPIView,
+    TaskMemberInviteView,
+    SubtaskAcceptAPIView,
+    SubtaskAddNoteAPIView,
+    TaskSendToAPIView,
+    TaskClientEditAPIView,
+    TaskClientAcceptAPIView
+
+)
+
+urlpatterns = [
+    path('workspaces/', WorkspaceListCreateAPIView.as_view(), name='workspace-list-api'),
+    path('workspaces/<int:pk>/', WorkspaceRetrieveUpdateDestroyAPIView.as_view(), name='workspace-update-destroy'),
+    path('workspaces/categories/', WorkspaceCategoryListAPIView.as_view(), name='workspace-categories'),
+    path('workspaces/member/remove/<int:pk>/', WorkspaceMemberRemoveView.as_view(), name='workspace-member-remove'),
+    path('workspaces/member/role/<int:pk>/', WorkspaceMemberRoleUpdateAPIView.as_view(), name="workspace-member-role-update"),
+    path('projects/', ProjectListCreateAPIView.as_view(), name='workspace-projects'),
+    path('projects/<int:pk>/', ProjectRetrieveUpdateDestoryAPIView.as_view(), name='workspace-projects-update-destroy'),
+    path('projects/member/remove/<int:pk>/', ProjectMemberRemoveView.as_view(), name='project-member-remove'),
+    path('projects/member/role/<int:pk>/', ProjectMemberRoleUpdateAPIView.as_view(), name='project-member-role-update'),
+    path('tasks/', TaskListCreateAPIView.as_view(), name="tasks"),
+    path('tasks/<int:pk>/', TaskRetriveUpdateDestroyAPIView.as_view(), name="task-update-destroy"),
+    path('tasks/completed/<int:pk>/', TaskCompletedAPIView.as_view(), name="task-completed"),
+    path('tasks/member/<int:pk>/', TaskAddMemberAPIView.as_view(), name="task-add-member"),
+    path('tasks/member/invite/<int:pk>/', TaskMemberInviteView.as_view(), name='task-member-invite'),
+    path('tasks/send/', TaskSendToAPIView.as_view(), name='task-send'),
+    path('tasks/client/edit/<int:pk>/', TaskClientEditAPIView.as_view(), name='task-cleint-edit'),
+    path('tasks/client/accept/<int:pk>/', TaskClientAcceptAPIView.as_view(), name='task-cleint-accept'),
+    path('subtasks/', SubtaskListCreateAPIView.as_view(), name='subtasks'),
+    path('subtasks/<int:pk>/', SubtaskRetrieveUpdateDestroyAPIView.as_view(), name='subtasks-update-destroy'),
+    path('subtasks/completed/<int:pk>/', SubtaskCompletedAPIView.as_view(), name="subtask-completed"),
+    path('subtasks/accepted/<int:pk>/', SubtaskAcceptAPIView.as_view(), name="subtask-accepted"),
+    path('subtasks/note/<int:pk>/', SubtaskAddNoteAPIView.as_view(), name="subtask-note"),
+]

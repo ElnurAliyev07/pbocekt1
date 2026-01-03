@@ -1,0 +1,2 @@
+from .freelancer_category import FreelancerCategory
+from .freelancer_profession import FreelancerProfession
